@@ -1,0 +1,8 @@
+# Original PDFs and the drop zone: large, and the originals are not ours to redistribute
+Raw/
+Unsorted/
+
+# Local tooling and scratch
+.venv/
+.staging/
+.DS_Store
