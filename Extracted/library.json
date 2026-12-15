@@ -695,7 +695,7 @@
         "type": "finding"
       },
       {
-        "text": "It reports the 2019 Flow Country fire as ~53.8 km² of peatland (p.9). Other sources say >60 km²; see fire (LiteratureResearch/01_fire.md).",
+        "text": "It reports the 2019 Flow Country fire as ~53.8 km² of peatland (p.9). Other sources say >60 km²; see fire (Notes/01_fire.md).",
         "type": "finding"
       }
     ],
@@ -4774,7 +4774,7 @@
     "doi": null,
     "evidence": [
       {
-        "text": "RR1355's methods, applied to about 12,800 km² (about 680,000 ha of peat). Outputs are Good / Stiff / Degrading probabilities for 2015–19 and 2019–23, with overall and year-on-year change. The data are openly downloadable (see satellite data (LiteratureResearch/06_satellite_data.md)).",
+        "text": "RR1355's methods, applied to about 12,800 km² (about 680,000 ha of peat). Outputs are Good / Stiff / Degrading probabilities for 2015–19 and 2019–23, with overall and year-on-year change. The data are openly downloadable (see satellite data (Notes/06_satellite_data.md)).",
         "type": "finding"
       },
       {
@@ -6766,7 +6766,7 @@
         "type": "finding"
       },
       {
-        "text": "Their own stated next steps overlap our gaps 1–3 (in LiteratureResearch/08_directions.md). Coordinate rather than duplicate.",
+        "text": "Their own stated next steps overlap our gaps 1–3 (in Notes/08_directions.md). Coordinate rather than duplicate.",
         "type": "reading"
       }
     ],
@@ -6979,7 +6979,7 @@
         "type": "finding"
       },
       {
-        "text": "The direct answer to gap 3 (in LiteratureResearch/08_directions.md): peat driven by rainfall is like vegetation driven by precipitation.",
+        "text": "The direct answer to gap 3 (in Notes/08_directions.md): peat driven by rainfall is like vegetation driven by precipitation.",
         "type": "reading"
       }
     ],
@@ -8147,7 +8147,7 @@
         "type": "finding"
       },
       {
-        "text": "The template for gap 5 (in LiteratureResearch/08_directions.md): check critical slowing down against measured recovery, here after drought or fire.",
+        "text": "The template for gap 5 (in Notes/08_directions.md): check critical slowing down against measured recovery, here after drought or fire.",
         "type": "reading"
       }
     ],
@@ -10675,7 +10675,7 @@
         "type": "reading"
       },
       {
-        "text": "The \"bigger swing = healthier\" rule from the Flow Country does not hold across land uses. That supports the need for a model-based reading of breathing indicators (gap 4 in LiteratureResearch/08_directions.md).",
+        "text": "The \"bigger swing = healthier\" rule from the Flow Country does not hold across land uses. That supports the need for a model-based reading of breathing indicators (gap 4 in Notes/08_directions.md).",
         "type": "reading"
       }
     ],

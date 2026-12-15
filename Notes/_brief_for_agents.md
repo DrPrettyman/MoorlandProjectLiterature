@@ -11,7 +11,7 @@ This file holds the instructions given to each research agent so that the notes 
 
 ## What is already in the local library
 
-`Literature/library.json` (keys of the form `<firstauthor><year><journal>`). Full text in `Literature/Text/<key>.md`. Peat-relevant ones: `bradley2022esurf`, `bradley2025naturescot`, `marshall2021naturescot`, `marshall2022rs`, `hrysiewicz2023rse`, `toca2022ijrs`, `toca2023rs`, `asmuss2019rs`, `jassey2018gcb`, `lamentowicz2019biollett`, `lamentowicz2020egu`, `fewster2022natclim`. The rest are mainly EWS theory (Scheffer, Dakos, Lenton, Livina, Kéfi, Williamson, Ritchie, Radhakrishnan, etc.). Check with `jq -r 'keys[]' Literature/library.json` and `grep -il <term> Literature/Text/*.md`. When a paper is already in the library, cite it by key and say "(in library)".
+`Literature/Extracted/library.json` (keys of the form `<firstauthor><year><journal>`). Full text in `Literature/Extracted/Text/<key>.md`. Peat-relevant ones: `bradley2022esurf`, `bradley2025naturescot`, `marshall2021naturescot`, `marshall2022rs`, `hrysiewicz2023rse`, `toca2022ijrs`, `toca2023rs`, `asmuss2019rs`, `jassey2018gcb`, `lamentowicz2019biollett`, `lamentowicz2020egu`, `fewster2022natclim`. The rest are mainly EWS theory (Scheffer, Dakos, Lenton, Livina, Kéfi, Williamson, Ritchie, Radhakrishnan, etc.). Check with `jq -r 'keys[]' Literature/Extracted/library.json` and `grep -il <term> Literature/Extracted/Text/*.md`. When a paper is already in the library, cite it by key and say "(in library)".
 
 ## Conventions (strict)
 
@@ -21,12 +21,12 @@ This file holds the instructions given to each research agent so that the notes 
 - Keep **facts from sources** separate from **our reading**; label interpretation *(our reading)*.
 - Claims about events, policy, funding, satellite missions: give a source or mark **(unverified)**.
 - British English. Plain markdown. No emojis.
-- Do not download PDFs or write files anywhere except your own note file in `LiteratureResearch/`.
+- Do not download PDFs or write files anywhere except your own note file in `Literature/Notes/`.
 - Do not include the user's name or any project details in web search queries beyond the scientific topic terms (searching for collaborators' published work by name is fine).
 
 ## Note template
 
-Write one file, `LiteratureResearch/<NN_theme>.md`, with these sections:
+Write one file, `Literature/Notes/<NN_theme>.md`, with these sections:
 
 1. **Title and one-paragraph summary** of the theme as it bears on the proposal.
 2. **The regime shifts in this theme**: what states, what transitions, what drivers, time-scales (fast vs slow), reversibility/hysteresis, and the evidence that they are genuinely nonlinear/bistable (vs gradual).

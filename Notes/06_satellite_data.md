@@ -37,8 +37,8 @@ This theme is about what the data can see, not about the ecology itself. Ecologi
 **(b) "Regime shifts" in the observing system that can mimic or mask EWS** *(our reading, from the facts in section 3)*
 
 - **Revisit changes.** The lag-1 autocorrelation of a process sampled every 6 days is not comparable with one sampled every 12 days. For an Ornstein–Uhlenbeck process, $\rho(\Delta t)=e^{-\Delta t/\tau}$, so going from 12 to 6 days raises $\rho$ with no change in resilience. The Sentinel-1 record over the UK has at least four sampling regimes (section 3.1).
-- **Missing data that depend on state.** Coherence-gated methods (ISBAS/APSIS keeps a pixel's interferograms only above a coherence threshold; see [ISBAS licensing note](../InSAR/ISBAS_licensing.md)) drop dry, decorrelated epochs. The gaps are therefore correlated with the stress that EWS should detect.
-- **Processing filters.** Temporal smoothing, the choice of interferogram network (maximum temporal baseline) and unwrapping all impose correlation structure. ISBAS settings for the Flow Country were: maximum temporal separation 1 year, coherence threshold 0.25 (`marshall2022rs`, p.6, as summarised in the [licensing note](../InSAR/ISBAS_licensing.md)).
+- **Missing data that depend on state.** Coherence-gated methods (ISBAS/APSIS keeps a pixel's interferograms only above a coherence threshold; see [ISBAS licensing note](../../InSAR/ISBAS_licensing.md)) drop dry, decorrelated epochs. The gaps are therefore correlated with the stress that EWS should detect.
+- **Processing filters.** Temporal smoothing, the choice of interferogram network (maximum temporal baseline) and unwrapping all impose correlation structure. ISBAS settings for the Flow Country were: maximum temporal separation 1 year, coherence threshold 0.25 (`marshall2022rs`, p.6, as summarised in the [licensing note](../../InSAR/ISBAS_licensing.md)).
 - **Moisture phase bias.** It depends on the temporal baseline and on the moisture history (Ansari et al. 2021; Zwieback search results), so "motion" variance can partly reflect rainfall variability.
 
 ## 3. What satellites can see
@@ -83,7 +83,7 @@ This theme is about what the data can see, not about the ecology itself. Ecologi
 
 | Tool / product | What it is | Peat relevance and pitfalls | Source |
 | --- | --- | --- | --- |
-| ISBAS / APSIS (Nottingham, Terra Motion) | Intermittent SBAS that keeps pixels coherent in only some interferograms | Used for all Nottingham/UHI peat work, NatureScot RR1356 and Natural England JP062. Proprietary; see [ISBAS_licensing.md](../InSAR/ISBAS_licensing.md). Original method in Sowter et al. (2013); precision vs intermittent coherence in Cigna & Sowter (2017) | DOIs in section 4 |
+| ISBAS / APSIS (Nottingham, Terra Motion) | Intermittent SBAS that keeps pixels coherent in only some interferograms | Used for all Nottingham/UHI peat work, NatureScot RR1356 and Natural England JP062. Proprietary; see [ISBAS_licensing.md](../../InSAR/ISBAS_licensing.md). Original method in Sowter et al. (2013); precision vs intermittent coherence in Cigna & Sowter (2017) | DOIs in section 4 |
 | StaMPS (+ SNAP2StaMPS) | PS and small-baseline MTI (Hooper 2004, 2008). SNAP2StaMPS is a SNAP→StaMPS bridge (Delgado Blasco et al. 2019) | PS density over bog expected to be low. MATLAB dependency **(unverified)** | 10.1029/2004GL021737; 10.1029/2008GL034654; 10.3390/rs11020129 |
 | ISCE2 / ISCE3 (JPL) | Interferometric processors. ASF HyP3 burst InSAR uses ISCE2 | ISCE3 status and Sentinel-1 workflow **(unverified)** | [ASF HyP3 docs](https://hyp3-docs.asf.alaska.edu/guides/burst_insar_product_guide/) |
 | ASF HyP3 | On-demand cloud InSAR: GAMMA full-scene or ISCE2 bursts (up to 15 contiguous bursts), with an SBAS pair-selection tool. Products kept for 14 days | Walker et al. (2025) used HyP3 (plugin v7.7.1) for Flow Country coherence. *(our reading)* This shows an open route already used inside the group | [HyP3 products](https://hyp3-docs.asf.alaska.edu/products/) |
@@ -212,7 +212,7 @@ Not researched in depth (search limit). The key facts below are marked unverifie
 
 ## 6. Gaps
 
-1. **No open, validated InSAR pipeline for UK blanket bog.** National peat products rest on proprietary APSIS (RR1356 uses Terra Motion; JP062 includes Terramotion). The JP062 snippet says open-source InSAR maps do not fully meet the need. *(Source: NatureScot RR1356 and JP062 pages; [licensing note](../InSAR/ISBAS_licensing.md).)*
+1. **No open, validated InSAR pipeline for UK blanket bog.** National peat products rest on proprietary APSIS (RR1356 uses Terra Motion; JP062 includes Terramotion). The JP062 snippet says open-source InSAR maps do not fully meet the need. *(Source: NatureScot RR1356 and JP062 pages; [licensing note](../../InSAR/ISBAS_licensing.md).)*
 2. **The moisture phase bias over peat is unquantified.** `hrysiewicz2023rse` (lines 647–649) calls for it to "be quantified" against in-situ displacement. The search found no peat-specific quantification.
 3. **C-band InSAR is least reliable during droughts, when resilience is tested** (`marshall2022rs`, p.6 and p.17; Hrysiewicz et al. 2024). EWS from motion alone would have data missing exactly at the stress points.
 4. **No study treats Sentinel-1's sampling changes (6/12/6-day; three-satellite interlude in 2026) as a confounder for autocorrelation-based indicators.** *(our reading; nothing found.)*
@@ -323,4 +323,4 @@ Not researched in depth (search limit). The key facts below are marked unverifie
 - [Wildlife and land use](04_wildlife_landuse.md): muirburn and grazing seen in backscatter or optical data.
 - [Restoration and policy](05_restoration_policy.md): NatureScot RR1356 condition classes, Natural England JP062, MRV (Williamson 2026), Peatland Action monitoring.
 - [EWS methods](07_ews_methods.md): sampling-aware indicators, recovery rates, satellite resilience studies (Verbesselt 2016; Smith 2022; Forzieri 2022), multivariate and spatial EWS.
-- Local context: [ISBAS/APSIS licensing](../InSAR/ISBAS_licensing.md); `CLAUDE.md`, section "Open-source InSAR pipeline".
+- Local context: [ISBAS/APSIS licensing](../../InSAR/ISBAS_licensing.md); `CLAUDE.md`, section "Open-source InSAR pipeline".

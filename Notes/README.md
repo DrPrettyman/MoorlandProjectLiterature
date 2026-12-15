@@ -1,12 +1,12 @@
 # Literature research: regime shifts on peat moorland
 
-Notes from the first literature sweep for the proposal (December 2026): which regime shifts happen on peat moorland, what satellites can see of them, what early-warning (EWS) and tipping-point methods can do, who else is working on it, and where the gaps are. The project brief is in [`../CLAUDE.md`](../CLAUDE.md); the earlier working notes are in [`../notes/`](../notes/).
+Notes from the first literature sweep for the proposal (December 2026): which regime shifts happen on peat moorland, what satellites can see of them, what early-warning (EWS) and tipping-point methods can do, who else is working on it, and where the gaps are. The project brief is in [`../CLAUDE.md`](../../CLAUDE.md); the earlier working notes are in [`../notes/`](../../notes/).
 
 ## Start here
 
 1. [08 Synthesis: research areas, gaps and directions](08_directions.md): the ranked list of regime shifts, 11 cross-cutting gaps, four candidate project shapes, competitors, and questions for the team.
 2. [09 Papers to download](09_download_list.md): one deduplicated, prioritised list with DOIs checked against Crossref.
-3. **What filed papers actually say**, read in full, with verified quotes and page numbers: the `evidence` field of each paper in `Literature/library.json`. List it with `Literature/.venv/bin/python .claude/skills/litsort/lit.py ev <key>`, or search it with `... lit.py search <terms>`.
+3. **What filed papers actually say**, read in full, with verified quotes and page numbers: the `evidence` field of each paper in `Literature/Extracted/library.json`. List it with `Literature/.venv/bin/python .claude/skills/litsort/lit.py ev <key>`, or search it with `... lit.py search <terms>`.
 4. [00 Context](00_context.md): what we start from (the EGU 2026 work, the team's toolkit, key facts from the local library, precursor projects).
 
 ## Theme notes

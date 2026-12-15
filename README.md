@@ -4,19 +4,19 @@ Drop papers into `Unsorted/` and run **`/litsort`** in Claude Code. The procedur
 
 ## What each paper becomes
 
-Each paper gets a key `<firstauthor><year><journal>`, e.g. `prettyman2018epl`, and:
+Each paper gets a key `<firstauthor><year><journal>`, e.g. `prettyman2018epl`, and the parts below: the original in `Raw/`, everything derived from it in `Extracted/`.
 
 | Part | Contents |
 | --- | --- |
 | `Raw/<Category>/<key>.<ext>` | The original, renamed. Category: `Papers`, `Books` or `ConferenceAbstracts`. |
-| `Text/<key>.md` | Its text, converted by [Marker](https://github.com/datalab-to/marker), with equations as LaTeX. The front matter gives the key, title, DOI, original file name and extractor. |
-| `library.json` | **The record**, one per key: `doi`, `title`, `authors`, `year`, `journal`, `type`, `url`, `abstract` (plain text) and `abstract_source` (`crossref`, `datacite`, `openalex`, `paper` or `summary`), `keywords`, `author_keywords`, `topics`, `tags`, `evidence`, `file_version`, `file`, `original_file`, `date_downloaded`, `added`, `n_refs`, `refs_source`, `openalex_id`. |
-| `library.bib` | Its BibTeX entry, with `doi` and `file` fields. Cite papers by key. |
-| `references.jsonl` | One line per reference it cites: `citing`, `n`, `doi`, `title`, `authors` (first author), `year`, `journal`, `raw`, `in_library` (the key, if we have that paper). |
+| `Extracted/Text/<key>.md` | Its text, converted by [Marker](https://github.com/datalab-to/marker), with equations as LaTeX. The front matter gives the key, title, DOI, original file name and extractor. |
+| `Extracted/library.json` | **The record**, one per key: `doi`, `title`, `authors`, `year`, `journal`, `type`, `url`, `abstract` (plain text) and `abstract_source` (`crossref`, `datacite`, `openalex`, `paper` or `summary`), `keywords`, `author_keywords`, `topics`, `tags`, `evidence`, `file_version`, `file`, `original_file`, `date_downloaded`, `added`, `n_refs`, `refs_source`, `openalex_id`. |
+| `Extracted/library.bib` | Its BibTeX entry, with `doi` and `file` fields. Cite papers by key. |
+| `Extracted/references.jsonl` | One line per reference it cites: `citing`, `n`, `doi`, `title`, `authors` (first author), `year`, `journal`, `raw`, `in_library` (the key, if we have that paper). |
 
 `library.json` is the source of truth; `lit.py check` verifies that the `.bib` entries and the Text front matter agree with it.
 
-Other files: `journals.json` (journal → abbreviation used in keys), `tags.json` (our tag vocabulary; edit freely), `.staging/` (papers being filed), `.venv/` (Python environment for Marker; its models, about 3 GB, are cached in `~/.cache/huggingface`).
+Other files: `Extracted/journals.json` (journal → abbreviation used in keys), `Extracted/tags.json` (our tag vocabulary; edit freely), `Notes/` (theme-level literature notes: regime shifts on peat moorland, gaps and research directions; start at its `README.md`; per-paper findings stay in each record's `evidence`), `.staging/` (papers being filed), `.venv/` (Python environment for Marker; its models, about 3 GB, are cached in `~/.cache/huggingface`).
 
 ## What's in a record
 
@@ -48,10 +48,10 @@ $L $S check                                 # consistency check
 Or with `jq` and `grep`:
 
 ```bash
-jq -r 'to_entries[] | "\(.key)\t\(.value.title)"' Literature/library.json
-jq -r 'to_entries[] | select(.value.file_version) | "\(.key)\t\(.value.file_version)"' Literature/library.json
-jq -c 'select(.doi == "10.1038/nature10723") | .citing' Literature/references.jsonl
-grep -il "potential analysis" Literature/Text/*.md
+jq -r 'to_entries[] | "\(.key)\t\(.value.title)"' Literature/Extracted/library.json
+jq -r 'to_entries[] | select(.value.file_version) | "\(.key)\t\(.value.file_version)"' Literature/Extracted/library.json
+jq -c 'select(.doi == "10.1038/nature10723") | .citing' Literature/Extracted/references.jsonl
+grep -il "potential analysis" Literature/Extracted/Text/*.md
 ```
 
 Or ask Claude, e.g. `/litsort search tipping peat`.

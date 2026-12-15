@@ -37,7 +37,7 @@ Each has a source in the theme notes. These are the candidate "gaps" for the cas
 8. **Pre-fire peat state is not used for fire danger or severity.** UK danger rating is weather-based, and the best severity model explains R² = 0.25 of dNBR (Naszarkowski et al. 2024). FIRE BLANKET's InSAR result exists only as an abstract (EGU21-9505). Depth of burn is invisible to optical sensors.
 9. **Peat-slide warning is static.** Susceptibility maps exist (Islam et al. 2022; Large et al. 2025). Time-dependent warning is proposed but not done (`marshall2021naturescot`).
 10. **There is no uncertainty budget for an EWS estimate.** Processing choices, sampling and sensor changes all affect the indicator, and no standard exists for quantifying that ([07](07_ews_methods.md)). This is a natural NPL contribution.
-11. **There is no open, validated InSAR processing chain for UK blanket bog.** National products rest on proprietary APSIS ([06](06_satellite_data.md); [licensing](../InSAR/ISBAS_licensing.md)).
+11. **There is no open, validated InSAR processing chain for UK blanket bog.** National products rest on proprietary APSIS ([06](06_satellite_data.md); [licensing](../../InSAR/ISBAS_licensing.md)).
     - Natural England JP062 (`williamson2025naturalengland`, pp.6, 43, 46, 65) found that open IPTA reproduced peat cameras where it had points, but its coverage was too sparse. APSIS had full coverage but did not reproduce the camera series at most English sites. EGMS covers 22% of peaty soils.
     - So in England *neither* route is validated. The pipeline is a research question, not a given, and the peat-camera network is the obvious validation set.
 
