@@ -2,7 +2,6 @@
 key: kantelhardt2001physa
 title: "Detecting long-range correlations with detrended fluctuation analysis"
 doi: 10.1016/s0378-4371(01)00144-3
-file_version: "Author preprint; page numbers differ from the published version"
 original_file: "kantelhardt2001.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 12s"
 extracted: 2026-12-14

@@ -2,7 +2,6 @@
 key: sudakov2013ptrsa
 title: "Bifurcations of the climate system and greenhouse gas emissions"
 doi: 10.1098/rsta.2011.0473
-file_version: "Abstract only (full text paywalled, not saved)"
 original_file: "sudakov2013bifurcations_abstract.md"
 extracted_with: "copied (plain text)"
 extracted: 2026-12-14

@@ -1,7 +1,6 @@
 ---
 key: strogatz2016book
 title: "Bifurcations"
-file_version: "Chapter from the ProQuest Ebook Central edition (Taylor & Francis, 2016)"
 original_file: "strogatz_ch3_bifurcations.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 30s"
 extracted: 2026-12-14

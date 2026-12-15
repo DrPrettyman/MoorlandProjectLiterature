@@ -1,7 +1,6 @@
 ---
 key: bradley2025naturescot
 title: "Analysis of an InSAR “bog breathing” based classification of peatland condition relative to field observations in Cairnsmore of Fleet National Nature Reserve"
-file_version: "Saved web page (browser PDF print of the NatureScot report page)"
 original_file: "bradley2025naturescot.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 16s"
 extracted: 2026-12-14

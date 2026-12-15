@@ -2,7 +2,6 @@
 key: hrysiewicz2023rse
 title: "SAR and InSAR data linked to soil moisture changes on a temperate raised peatland subjected to a wildfire"
 doi: 10.1016/j.rse.2023.113516
-file_version: "EarthArXiv preprint (doi:10.31223/x50h0k), not peer reviewed; content and page numbers may differ from the published version"
 original_file: "hrysiewicz2023sar.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 19s"
 extracted: 2026-12-14

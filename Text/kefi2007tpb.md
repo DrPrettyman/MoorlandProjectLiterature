@@ -2,7 +2,6 @@
 key: kefi2007tpb
 title: "Local facilitation, bistability and transitions in arid ecosystems"
 doi: 10.1016/j.tpb.2006.09.003
-file_version: "Article in press (pre-issue proof); page numbers may differ from the published version"
 original_file: "kefi2006.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 12s"
 extracted: 2026-12-14

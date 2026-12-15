@@ -2,7 +2,6 @@
 key: livina2013physa
 title: "Forecasting the underlying potential governing the time series of a dynamical system"
 doi: 10.1016/j.physa.2013.04.036
-file_version: "arXiv preprint arXiv:1212.4090v2; page numbers differ from the published version"
 original_file: "livina2013forecasting.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 9s"
 extracted: 2026-12-14

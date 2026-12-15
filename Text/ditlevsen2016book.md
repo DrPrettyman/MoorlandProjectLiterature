@@ -2,7 +2,6 @@
 key: ditlevsen2016book
 title: "Tipping Points in the Climate System"
 doi: 10.1017/9781316339251.003
-file_version: "Author preprint dated 26 August 2015; content and page numbers may differ from the published chapter"
 original_file: "ditlevsen2015.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 18s"
 extracted: 2026-12-14

@@ -2,7 +2,6 @@
 key: sudakov2015imajam
 title: "A mathematical model for a positive permafrost carbon-climate feedback"
 doi: 10.1093/imamat/hxu010
-file_version: "Abstract only (full text paywalled, not saved)"
 original_file: "sudakov2015mathematical_abstract.md"
 extracted_with: "copied (plain text)"
 extracted: 2026-12-14

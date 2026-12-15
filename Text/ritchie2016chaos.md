@@ -2,7 +2,6 @@
 key: ritchie2016chaos
 title: "Early-warning indicators for rate-induced tipping"
 doi: 10.1063/1.4963012
-file_version: "arXiv preprint arXiv:1509.01696; page numbers differ from the published version"
 original_file: "ritchie2016.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 16s"
 extracted: 2026-12-14

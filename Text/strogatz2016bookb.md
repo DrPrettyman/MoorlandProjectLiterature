@@ -1,7 +1,6 @@
 ---
 key: strogatz2016bookb
 title: "Bifurcations Revisited"
-file_version: "Chapter from the ProQuest Ebook Central edition (Taylor & Francis, 2016)"
 original_file: "strogatz_ch8_bifurcations_revisited.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 49s"
 extracted: 2026-12-14

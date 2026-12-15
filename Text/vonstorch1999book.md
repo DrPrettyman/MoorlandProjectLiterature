@@ -2,7 +2,6 @@
 key: vonstorch1999book
 title: "Empirical Orthogonal Functions"
 doi: 10.1017/cbo9780511612336.014
-file_version: "Chapter 13 of the book, with the book's reference list appended"
 original_file: "Statistical_analysis_in_climate_with_references.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 29s"
 extracted: 2026-12-14

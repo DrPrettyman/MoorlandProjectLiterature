@@ -2,7 +2,6 @@
 key: livina2011book
 title: "Seasonality Effects on Nonlinear Properties of Hydrometeorological Records"
 doi: 10.1007/978-3-642-14863-7_13
-file_version: "Pre-publication chapter (Springer SPIN version, 15 April 2010); page numbers differ from the published book"
 original_file: "livina2011book.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 13s"
 extracted: 2026-12-14

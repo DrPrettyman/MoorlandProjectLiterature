@@ -2,7 +2,6 @@
 key: jassey2018gcb
 title: "Tipping point in plant–fungal interactions under severe drought causes abrupt rise in peatland ecosystem respiration"
 doi: 10.1111/gcb.13928
-file_version: "Accepted article (author manuscript); page numbers differ from the published version"
 original_file: "jassey2018tipping.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 13s"
 extracted: 2026-12-14

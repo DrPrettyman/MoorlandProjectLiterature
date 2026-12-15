@@ -2,7 +2,6 @@
 key: sudakov2017rs
 title: "The Geometry of Large Tundra Lakes Observed in Historical Maps and Satellite Images"
 doi: 10.3390/rs9101072
-file_version: "arXiv preprint arXiv:1709.02547v2; page numbers differ from the published version"
 original_file: "sudakov2017geometry.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 10s"
 extracted: 2026-12-14

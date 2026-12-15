@@ -2,7 +2,6 @@
 key: fewster2022natclim
 title: "Imminent loss of climate space for permafrost peatlands in Europe and Western Siberia"
 doi: 10.1038/s41558-022-01296-7
-file_version: "Accepted manuscript (White Rose Research Online); page numbers differ from the published version"
 original_file: "fewster2022imminent.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 14s"
 extracted: 2026-12-14

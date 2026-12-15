@@ -2,7 +2,6 @@
 key: taqqu1995fractals
 title: "ESTIMATORS FOR LONG-RANGE DEPENDENCE: AN EMPIRICAL STUDY"
 doi: 10.1142/s0218348x95000692
-file_version: "Author preprint; page numbers differ from the published version"
 original_file: "taqqu2.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 12s"
 extracted: 2026-12-14

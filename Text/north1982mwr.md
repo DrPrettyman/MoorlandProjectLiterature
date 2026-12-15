@@ -2,7 +2,6 @@
 key: north1982mwr
 title: "Sampling Errors in the Estimation of Empirical Orthogonal Functions"
 doi: 10.1175/1520-0493(1982)110<0699:seiteo>2.0.co;2
-file_version: "Scanned copy (no text layer); text is OCR"
 original_file: "north1982.pdf"
 extracted_with: "marker-pdf, version 2.2.1 (--mode fast), 8s"
 extracted: 2026-12-14

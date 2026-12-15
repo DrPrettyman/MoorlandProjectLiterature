@@ -87,7 +87,8 @@
     "europe": "Peatlands elsewhere in Europe",
     "boreal-arctic": "Boreal and Arctic peatlands: Canada, Fennoscandia, Russia, Alaska",
     "tropical-peat": "Tropical peatlands: South-East Asia, Congo Basin, Amazon",
-    "global": "Global or multi-region studies"
+    "global": "Global or multi-region studies",
+    "uk": "UK-wide or national studies (UK, Great Britain, England-, Scotland- or Wales-wide) with no single focus site"
   },
   "context": {
     "our-group": "By the project team or initial collaborators (Sudakow, Livina, Prettyman, Andersen, Large, Bradley)",
