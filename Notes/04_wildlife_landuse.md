@@ -4,7 +4,7 @@
 
 ## 1. Summary
 
-The wildlife of peat moorland rests on a short causal chain that satellites can largely observe: **land use (forestry, burning, grazing, drainage) → peat hydrology and vegetation structure → invertebrate prey → breeding waders and grouse.** The best-documented abrupt, human-driven change in this theme is the **afforestation of the Flow Country in the 1970s and 1980s**. More than 67,000 ha were ploughed and planted (HVL REPEAT project page), and up to 19% of the Flow Country's golden plover, dunlin and greenshank were lost (Stroud et al. 1987). The same area is now being reversed in a large **forest-to-bog restoration** programme with known felling dates. The restoration is led partly by our collaborator Roxane Andersen's group with RSPB. It is a natural experiment with known intervention dates, it is visible from Sentinel-1/2, Landsat and InSAR, and the Nottingham group has already shown that InSAR subsidence falls with time since felling across about 600 management blocks (`marshall2021naturescot`, in library). Recovery is slow and depends on the path taken. Vegetation is projected to need 50 to 285 years (Rydgren et al. 2025), while the carbon sink returns after about 10 to 16 years (Hambley et al. 2019). That makes recovery rate (resilience) the natural quantity to measure. On the biodiversity side, Pearce-Higgins and Carroll showed a threshold-like dependence of craneflies on soil moisture. In their work, summer drought cuts craneflies and, two years later, golden plover, and projected water-table falls give 15–51% declines in specialist birds by 2051–80 (Carroll et al. 2015). **Assessment *(our reading)*:** wildlife populations themselves are poor EWS targets. Animals cannot be seen in Sentinel-class data, the bird series are annual, short and sparse, and EWS in wild populations have a mixed record. Wildlife works best as the **impact and motivation layer**: why resilience loss in peat hydrology matters for a UNESCO World Heritage Site and its protected bird assemblage. **Land use**, especially forest-to-bog restoration and muirburn, is a strong **primary axis**, because its drivers and responses can be observed from orbit and its intervention dates are known.
+The wildlife of peat moorland rests on a short causal chain that satellites can largely observe: **land use (forestry, burning, grazing, drainage) → peat hydrology and vegetation structure → invertebrate prey → breeding waders and grouse.** The best-documented abrupt, human-driven change in this theme is the **afforestation of the Flow Country in the 1970s and 1980s**. More than 67,000 ha were ploughed and planted (HVL REPEAT project page), and up to 19% of the Flow Country's golden plover, dunlin and greenshank were lost (Stroud et al. 1987). The same area is now being reversed in a large **forest-to-bog restoration** programme with known felling dates. The restoration is led partly by our collaborator Roxane Andersen's group with RSPB. It is a natural experiment with known intervention dates, it is visible from Sentinel-1/2, Landsat and InSAR, and the Nottingham group has already shown that InSAR subsidence falls with time since felling across about 600 management blocks (`marshall2021naturescot`). Recovery is slow and depends on the path taken. Vegetation is projected to need 50 to 285 years (Rydgren et al. 2025), while the carbon sink returns after about 10 to 16 years (Hambley et al. 2019). That makes recovery rate (resilience) the natural quantity to measure. On the biodiversity side, Pearce-Higgins and Carroll showed a threshold-like dependence of craneflies on soil moisture. In their work, summer drought cuts craneflies and, two years later, golden plover, and projected water-table falls give 15–51% declines in specialist birds by 2051–80 (`carroll2015natcomms`). **Assessment *(our reading)*:** wildlife populations themselves are poor EWS targets. Animals cannot be seen in Sentinel-class data, the bird series are annual, short and sparse, and EWS in wild populations have a mixed record. Wildlife works best as the **impact and motivation layer**: why resilience loss in peat hydrology matters for a UNESCO World Heritage Site and its protected bird assemblage. **Land use**, especially forest-to-bog restoration and muirburn, is a strong **primary axis**, because its drivers and responses can be observed from orbit and its intervention dates are known.
 
 ## 2. The regime shifts in this theme
 
@@ -17,7 +17,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
   - **Spatial stall:** recovery progressed in wet microsites (furrows, flat ground) but stalled on plough ridges and steeper slopes (Hancock et al. 2018).
   - **Restoration method:** "enhanced" methods recovered raised, stabilised water tables faster than "standard" methods in two replicated BACI experiments over 6–7 years (Hughes et al. 2025).
   - **Carbon:** a site 10 years after restoration was still a net CO2 source (80 g C m⁻² yr⁻¹), while a 16-year site was a sink (71 g C m⁻² yr⁻¹) (Hambley et al. 2019, snippet). That is a sign change in the carbon balance at some point in the second decade.
-  - **Surface motion (`marshall2021naturescot`, in library):**
+  - **Surface motion (`marshall2021naturescot`):**
     - Unrestored, recently felled areas subside at about −10 mm/yr. Forest-to-bog sites subside at −3 to −4 mm/yr, and near-natural bog is stable or growing by 1–2 mm/yr.
     - Across about 600 Forsinard felling blocks, stability increases with time since felling.
     - Blocks restored after 2010 (whole-tree removal, rather than the earlier fell-to-waste) reached the same recovery about 8 years faster.
@@ -36,7 +36,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 
 - **Golden plover:** adult cranefly abundance tracks the previous August's temperature, and golden plover population change is negatively correlated with August temperature two years earlier. Hot summers dry the surface peat and kill young larvae (Pearce-Higgins et al. 2010). There is no evidence that a mismatch in timing drives the decline.
 - **Moisture dependence:** cranefly abundance has a **wedge-shaped** relationship with soil moisture: high moisture is a *necessary* condition for high abundance (Carroll et al. 2011, snippet). Blocking drains raises moisture and cranefly numbers, with the largest benefit in dry years and at dry sites.
-- **Projections:** a process model links water-table depth to craneflies and craneflies to golden plover, dunlin and red grouse. It projects 56–81% cranefly declines and 15–51% bird declines by 2051–80 (Carroll et al. 2015, `read: abstract`).
+- **Projections:** a process model links water-table depth to craneflies and craneflies to golden plover, dunlin and red grouse. It projects 56–81% cranefly declines and 15–51% bird declines by 2051–80 (`carroll2015natcomms`).
 - **Nonlinearity *(our reading)*:** the response is a threshold or envelope response to a driver, not evidence of bistability in the bird populations. The bistability (if any) lies in the peat hydrology (`02_hydrology_drought_carbon.md`). Wildlife inherits it as a consequence. The two-year lag is useful: it means hydrological EWS could give *ecological* lead time.
 
 ### 2.4 Red grouse cycles: a nonlinear-dynamics classic
@@ -61,7 +61,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 
 ### 2.6 Muirburn (rotational heather burning)
 
-- **Repeat intervals:** Sentinel-2 dNBR/NDVI mapping of English moorlands gives a repeat interval of about 20 years on the North York Moors and 40–66 years elsewhere (Lees et al. 2021, `read: abstract`).
+- **Repeat intervals:** Sentinel-2 dNBR/NDVI mapping of English moorlands gives a repeat interval of about 20 years on the North York Moors and 40–66 years elsewhere (`lees2021erc`).
 - **Recovery:** recovery time after burning depends on burn size and severity, altitude and summer weather. Hot, dry summers lengthen recovery. The authors explicitly frame **recovery rate as a resilience indicator**.
 - *(our reading)* Muirburn is a repeated, dated, small perturbation, which suits recovery-rate EWS well (link to `01_fire.md`).
 
@@ -71,7 +71,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 - **Beavers:** no peer-reviewed study of beavers on blanket bog was found. The Scottish beaver hydrology work is on floodplains and headwaters (UCL thesis, 2024, snippet).
 - **Heather beetle (*Lochmaea suturalis*):** usually stable, but it can erupt into large outbreaks. Damaged heather turns "deep orange-red" in late summer (Country Life and Natural England, snippets). **No satellite detection study was found.** Eruptive insect dynamics are a candidate regime shift that Sentinel-2 could see *(our reading)*.
 - **Palaeo-analogues (in library):**
-  - `lamentowicz2019biollett`: over 2000 years of Polish peat records, testate-amoeba reconstructions show a **community-level tipping point at a water level of about 11.7 cm**, with 45 taxa switching between 8 and 17 cm.
+  - `lamentowicz2019biollett`: over 2000 years of Polish peat records, testate-amoeba reconstructions show a **community-level tipping point at a water level of about 11.7 cm**, with 45 taxa switching between 5 and 18 cm.
   - `jassey2018gcb`: plant and fungal communities and ecosystem respiration shift abruptly when the water table falls below **−24 cm**.
   - These give the only direct evidence of biodiversity *thresholds* in peat, and they are hydrological. Testate amoebae (Amesbury et al. 2016 transfer function) provide long water-table proxies on which palaeo-EWS could be tested.
 
@@ -81,7 +81,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 | --- | --- | --- | --- | --- |
 | Surface motion ("bog breathing") | Sentinel-1 InSAR (ISBAS/APSIS; open alternatives, see `06_satellite_data.md`) | ~20–90 m, 6–12 days | Recovery after felling (`marshall2021naturescot`); loss of seasonal oscillation on degraded sites; edge gradients | Standing forest decorrelates C-band; felling residue; drought unreliability (`marshall2022rs`) |
 | Backscatter (VV/VH) | Sentinel-1 GRD | 10–20 m, 6–12 days | Water-table proxy on near-natural vs restored ex-forest sites (`toca2023rs`); clear-fell detection (CUSUM; Ruiz-Ramos et al. 2020, 82–86% user's accuracy, ≥0.4 ha) | Moisture vs roughness confound; ridge-and-furrow microtopography (`toca2023rs`) |
-| Optical indices (NDVI, NBR, NDWI, red-edge) | Sentinel-2 (2015–), Landsat (1984–) | 10–30 m, 2–16 days (clouds) | Muirburn patches and recovery (Lees et al. 2021; Labenski et al. 2024); felling; heather browning (beetle, untested); grass vs heather phenology (grazing, untested) | Persistent cloud in N Scotland; mixed pixels |
+| Optical indices (NDVI, NBR, NDWI, red-edge) | Sentinel-2 (2015–), Landsat (1984–) | 10–30 m, 2–16 days (clouds) | Muirburn patches and recovery (`lees2021erc`; Labenski et al. 2024); felling; heather browning (beetle, untested); grass vs heather phenology (grazing, untested) | Persistent cloud in N Scotland; mixed pixels |
 | Tree-cover loss | Hansen Global Forest Change / Global Forest Watch (Landsat) | 30 m, annual, 2000– | Felling dates for forest-to-bog blocks | Annual only; misses partial felling; needs check against FLS/RSPB records |
 | Structure | Airborne LiDAR (Scottish public LiDAR, EA in England) | 0.5–2 m, one-off | Pools, flatness and openness (wader habitat predictors in Wilson et al. 2014), plantation edges | Not a time series |
 | Fire | MODIS/VIIRS active fire, burned area | 375 m–1 km | Wildfire vs muirburn (see `01_fire.md`) | Small burns missed |
@@ -93,9 +93,9 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 
 | Paper (authors, year, journal) | DOI/link | Why it matters | read | OA | in library? |
 | --- | --- | --- | --- | --- | --- |
-| Marshall, Bradley, Large et al. 2021, NatureScot report, "Using peatland surface motion (bog breathing) to monitor Peatland Action sites" | (in library) | InSAR recovery vs time since felling over ~600 Forsinard blocks; post-2010 removal ~8 yr faster; edge gradient 100–200 m. **Our group's precursor** | full text | yes | yes (`marshall2021naturescot`) |
-| Toca et al. 2023, Remote Sensing | (in library) | Sentinel-1 backscatter vs water-table depth on near-natural and restored ex-forest bogs, Forsinard | full text | yes | yes (`toca2023rs`) |
-| Bradley et al. 2022, Earth Surf. Dyn. | (in library) | Flow Country site context: forestry, drainage, grazing, burning; InSAR condition mapping | full text | yes | yes (`bradley2022esurf`) |
+| `marshall2021naturescot`, NatureScot report, "Using peatland surface motion (bog breathing) to monitor Peatland Action sites" | (in library) | InSAR recovery vs time since felling over ~600 Forsinard blocks; post-2010 removal ~8 yr faster; edge gradient 100–200 m. **Our group's precursor** | full text (evidence) | yes | yes |
+| `toca2023rs`, Remote Sensing | (in library) | Sentinel-1 backscatter vs water-table depth on near-natural and restored ex-forest bogs, Forsinard | full text (evidence) | yes | yes |
+| `bradley2022esurf`, Earth Surf. Dyn. | (in library) | Flow Country site context: forestry, drainage, grazing, burning; InSAR condition mapping | full text (evidence) | yes | yes |
 | Stroud, Reed, Pienkowski & Lindsay 1987, NCC, *Birds, bogs and forestry* | https://data.jncc.gov.uk/data/ca6054c4-f12b-4107-8745-f9f3140d2150/ncc-birds-bogs-forestry.pdf | Classic: up to 19% of golden plover, greenshank and dunlin lost to afforestation | search snippet | yes | no |
 | Lindsay et al. 1988, NCC, *The Flow Country* | https://data.jncc.gov.uk/data/4dd92d53-e015-433b-b5fb-c38d350e6e82/ncc-flow-country.pdf | Companion vegetation survey; basis of SPA/SAC/Ramsar designation | search snippet | yes | no |
 | Wilson et al. 2014, J. Appl. Ecol. 51:204–213 | https://doi.org/10.1111/1365-2664.12173 | Wader edge effects strongest within 700 m of mature plantations; absent soon after planting | search snippet | ? | no |
@@ -106,7 +106,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 | Howson et al. 2021, Ecohydrology | https://eprints.whiterose.ac.uk/176977/ | Water table 28.1 cm in afforested bog vs 9.7 cm intact; oldest restoration most bog-like | search snippet | yes | no |
 | Pearce-Higgins, Dennis, Whittingham & Yalden 2010, Glob. Change Biol. 16:12–23 | https://doi.org/10.1111/j.1365-2486.2009.01883.x | August temperature → craneflies → golden plover with a 2-yr lag | search snippet | ? | no |
 | Carroll, Dennis, Pearce-Higgins & Thomas 2011, Glob. Change Biol. 17:2991–3001 | https://doi.org/10.1111/j.1365-2486.2011.02416.x | Wedge-shaped cranefly–soil-moisture relationship; drain blocking helps most in dry years | search snippet | ? | no |
-| Carroll, Heinemeyer, Pearce-Higgins et al. 2015, Nat. Commun. 6:7851 | https://doi.org/10.1038/ncomms8851 | Water table → craneflies → 3 bird species; 15–51% bird declines by 2051–80 | abstract | yes (https://eprints.whiterose.ac.uk/87343/) | no |
+| `carroll2015natcomms`, Nat. Commun. 6:7851 | https://doi.org/10.1038/ncomms8851 | Water table → craneflies → 3 bird species; 15–51% bird declines by 2051–80 | full text (evidence) | yes (https://eprints.whiterose.ac.uk/87343/) | yes |
 | Douglas, Bellamy, Stephen, Pearce-Higgins et al. 2014, J. Appl. Ecol. 51:194–203 | https://doi.org/10.1111/1365-2664.12167 | Curlew decline linked to woodland cover and predation | search snippet | ? | no |
 | Murgatroyd et al. 2019, Nat. Commun. 10:1094 | https://doi.org/10.1038/s41467-019-09044-w | Hen harrier disappearances on grouse moors; policy driver for licensing | abstract | yes | no |
 | Hudson, Dobson & Newborn 1998, Science 282:2256–2258 | https://gwct.org.uk/research/scientific-publications/1990-99/1998/hudson1998/ | Parasite removal prevents grouse population crashes | search snippet | ? | no |
@@ -115,15 +115,15 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 | Welch 1984, J. Appl. Ecol. 21:209–225 | https://www.britishecologicalsociety.org/applied-ecology-resources/document/19840765765/ | Grazing intensity → heather vs graminoid dominance | search snippet | ? | no |
 | DeGabriel, Albon et al. 2011, J. Appl. Ecol. 48:1269–1277 | https://agris.fao.org/search/ru/records/65e018b390674e46e6548649 | Sheep presence reduces deer impact on heather | search snippet | ? | no |
 | Campbell & Marchbank 2013, SNH Commissioned Report 527 | https://www.nature.scot/sites/default/files/2025-06/naturescot-commissioned-report-527.pdf | Deer density (~27 km⁻²) vs blanket bog erosion and trampling, Monadhliath | read (summary) | yes | no |
-| Lees, Buxton, Boulton, Abrams & Lenton 2021, Environ. Res. Commun. 3:085003 | https://doi.org/10.1088/2515-7620/ac1a5f | Sentinel-2 muirburn mapping; **recovery rate as resilience indicator**; Lenton group | abstract | yes | no |
+| `lees2021erc`, Environ. Res. Commun. 3:085003 | https://doi.org/10.1088/2515-7620/ac1a5f | Sentinel-2 muirburn mapping; **recovery rate as resilience indicator**; Lenton group | full text (evidence) | yes | yes |
 | Labenski et al. (or Clay et al.; attribution unclear) 2024, Environ. Sustain. Indic. | https://doaj.org/article/61ba7964b77e45498f4cc08fbb55a15a | Sentinel-2 harmonic models of post-fire recovery by upland cover type | search snippet | yes | no |
 | Ruiz-Ramos, Marino, Boardman & Suarez 2020, Remote Sensing 12:3061 | https://doi.org/10.3390/rs12183061 | Sentinel-1 CUSUM clear-fell detection in Scotland; **Open University** authors | abstract | yes | no |
 | Hansen et al. 2013, Science 342:850–853 | https://doi.org/10.1126/science.1244693 | Global Forest Change 30 m loss and gain (Global Forest Watch) | search snippet | ? | no |
 | Clements, Drake, Griffiths & Ozgul 2015, Am. Nat. | https://doi.org/10.1086/681573 | EWS in wild populations need high-quality data; subsampling muffles or magnifies signals | search snippet | ? | no |
 | Clements & Ozgul 2016, Nat. Commun. 7:10984 | https://doi.org/10.1038/ncomms10984 | Trait-based plus abundance EWS of population collapse | search snippet | yes (PMC4820807) | no |
 | Amesbury et al. 2016, Quat. Sci. Rev. 152:132–151 | https://doi.org/10.1016/j.quascirev.2016.09.024 | Pan-European testate-amoeba water-table transfer function (1,799 samples) | search snippet | yes (White Rose) | no |
-| Lamentowicz et al. 2019, Biol. Lett. | (in library) | Community tipping point at ~11.7 cm water level | full text | yes | yes (`lamentowicz2019biollett`) |
-| Jassey et al. 2018, Glob. Change Biol. | (in library) | Plant–fungal–respiration tipping point at −24 cm water table | full text | ? | yes (`jassey2018gcb`) |
+| `lamentowicz2019biollett`, Biol. Lett. | (in library) | Community tipping point at ~11.7 cm water level | full text (evidence) | yes | yes |
+| `jassey2018gcb`, Glob. Change Biol. | (in library) | Plant–fungal–respiration tipping point at −24 cm water table | full text (evidence) | ? | yes |
 | Kaasiku et al. 2022, Anim. Conserv. | https://doi.org/10.1111/acv.12774 | Fox-mediated edge effect on wader nest survival (Estonia) | search snippet | ? | no |
 
 **Policy and grey sources (for motivation, not science):**
@@ -140,7 +140,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 
 - **UHI Environmental Research Institute (Andersen, Hughes) with the RSPB Centre for Conservation Science (Hancock, Cowie; Carroll now at RSPB):** the forest-to-bog BACI experiments at Forsinard. They are **our partners**, not competitors. Their ground water-table, vegetation and bird data are the obvious validation set.
 - **HVL, Norway (Rydgren, Halvorsen, Töpper), REPEAT project with UHI and RSPB:** recovery-time estimation from vegetation plots by ordination-regression. They use no remote sensing (project page). They are complementary: a satellite recovery-rate approach would answer the same question with our tools.
-- **Exeter Global Systems Institute (Lenton, Boulton, Abrams, Lees):** satellite recovery rate as a resilience indicator on heather moorland (Lees et al. 2021). This is the **closest conceptual competitor** in the UK uplands. Boulton and Lenton also lead satellite-resilience work elsewhere (see `07_ews_methods.md`). They are possible partners, or else we need to differentiate clearly. Our edge would be InSAR, the multivariate and scaling indicators, and the Flow Country BACI design.
+- **Exeter Global Systems Institute (Lenton, Boulton, Abrams, Lees):** satellite recovery rate as a resilience indicator on heather moorland (`lees2021erc`). This is the **closest conceptual competitor** in the UK uplands. Boulton and Lenton also lead satellite-resilience work elsewhere (see `07_ews_methods.md`). They are possible partners, or else we need to differentiate clearly. Our edge would be InSAR, the multivariate and scaling indicators, and the Flow Country BACI design.
 - **Nottingham (Large, Bradley, Marshall), NERC InSAR ToPS project:** InSAR condition and restoration progress (`marshall2021naturescot`). This is our own group.
 - **BTO (Pearce-Higgins), York (Thomas) and Leeds (Holden, Heinemeyer):** the climate–cranefly–bird chain. They would be the partners for translating hydrological resilience into bird impacts.
 - **James Hutton Institute and BioSS (Hester, Albon, DeGabriel):** grazing impacts. NatureScot runs deer counts and the Peatland ACTION monitoring.
@@ -153,8 +153,8 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 1. **No study estimates resilience or recovery rate (autocorrelation or recovery from perturbations) from satellite time series across forest-to-bog restoration blocks.** `marshall2021naturescot` uses mean velocity and manual classes. Rydgren et al. (2025) use plots without remote sensing.
 2. **Whether recovery "stalls" in an alternative drier state, or is merely slow, is untested.** Hancock et al. (2018) report stalling on ridges and slopes, and Rydgren et al. (2025) report initial divergence. Neither tests bistability.
 3. **Hydrological edge effects (InSAR, 100–200 m) and bird edge effects (700 m) have not been mapped together.** Compare `marshall2021naturescot` with Wilson et al. (2014).
-4. **The cranefly–bird models use modelled water tables, not satellite-observed ones.** Carroll et al. (2015) used a peatland process model. A satellite water-table proxy (`toca2023rs`) could drive it at landscape scale.
-5. **Muirburn recovery-rate mapping exists for England but not, as far as this search found, for Scotland.** Lees et al. (2021) cover only four English uplands, yet Scotland now licenses muirburn under the 2024 Act. Scottish work may exist but was not found here (**check**).
+4. **The cranefly–bird models use modelled water tables, not satellite-observed ones.** `carroll2015natcomms` used a peatland process model. A satellite water-table proxy (`toca2023rs`) could drive it at landscape scale.
+5. **Muirburn recovery-rate mapping exists for England but not, as far as this search found, for Scotland.** `lees2021erc` covers only four English uplands, yet Scotland now licenses muirburn under the 2024 Act. Scottish work may exist but was not found here (**check**).
 6. **There is no satellite method for grazing pressure or deer impact on blanket bog.** No study was found. Campbell & Marchbank (2013) call for research on deer impacts on bog-surface integrity.
 7. **There is no satellite detection of heather beetle outbreaks**, although the browning is visible (Natural England and Country Life snippets). No study was found.
 8. **EWS for wild bird populations have a mixed record and need high-quality data** (Clements et al. 2015). This argues *against* making bird series themselves the EWS target.
@@ -181,7 +181,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 
 - **Question:** can satellite indicators of peat drying and memory give multi-year lead time on wader declines, via the cranefly chain?
 - **Data:** satellite water-table proxies (Sentinel-1 backscatter, InSAR amplitude); BTO/RSPB wader survey data; ERA5/HadUK rainfall and temperature.
-- **Method:** EWS on the hydrological proxy, fed into the Carroll et al. (2015) water-table → cranefly → bird response chain. Combine with edge-effect maps (Wilson et al. 2014). The output is risk maps over the World Heritage Site and SPA.
+- **Method:** EWS on the hydrological proxy, fed into the `carroll2015natcomms` water-table → cranefly → bird response chain. Combine with edge-effect maps (Wilson et al. 2014). The output is risk maps over the World Heritage Site and SPA.
 - **Why this team:** time-series and satellite strengths. Wildlife supplies the impact case.
 - **Risks:** bird data are coarse and annual; attribution is hard (predation, edges); data-sharing agreements are needed.
 
@@ -189,7 +189,7 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 
 - **Question:** is recovery from burning slowing in drier summers (a loss of resilience)? Can recovery rate monitor the muirburn licensing regime, including the 40 cm peatland definition?
 - **Data:** Sentinel-2 and Landsat dNBR/NDVI, Sentinel-1 backscatter and coherence, peat-depth maps.
-- **Method:** recovery-rate estimation (as in Lees et al. 2021), extended with InSAR and multivariate EWS. Compare burns on peat and non-peat. Link to `01_fire.md`.
+- **Method:** recovery-rate estimation (as in `lees2021erc`), extended with InSAR and multivariate EWS. Compare burns on peat and non-peat. Link to `01_fire.md`.
 - **Why this team:** recovery-rate EWS expertise, and the policy demand is new.
 - **Risks:** this overlaps the Exeter group, so we must differentiate or collaborate; cloud cover; small burns.
 
@@ -221,8 +221,8 @@ The wildlife of peat moorland rests on a short causal chain that satellites can 
 - Hughes et al. 2025, J. Appl. Ecol. (forest-to-bog BACI). DOI not seen; get it via https://pure.uhi.ac.uk/en/publications/hydrological-and-vegetation-change-during-peatland-restoration-at/ and ask Andersen.
 - Rydgren et al. 2025, Ecol. Appl. https://doi.org/10.1002/eap.70138
 - Hancock et al. 2018, Appl. Veg. Sci. https://doi.org/10.1111/avsc.12367
-- Lees et al. 2021, Environ. Res. Commun. https://doi.org/10.1088/2515-7620/ac1a5f
-- Carroll et al. 2015, Nat. Commun. https://doi.org/10.1038/ncomms8851
+- Lees et al. 2021, Environ. Res. Commun. https://doi.org/10.1088/2515-7620/ac1a5f `lees2021erc` (filed)
+- Carroll et al. 2015, Nat. Commun. https://doi.org/10.1038/ncomms8851 `carroll2015natcomms` (filed)
 - Wilson et al. 2014, J. Appl. Ecol. https://doi.org/10.1111/1365-2664.12173
 - Ruiz-Ramos et al. 2020, Remote Sensing. https://doi.org/10.3390/rs12183061
 

@@ -37,15 +37,15 @@ The instructions given to the research agents are in [_brief_for_agents.md](_bri
 
 ## Headline findings (14 December 2026)
 
-- **The gap is real.** No early-warning or critical-slowing-down analysis of SAR or InSAR time series over peat was found. Satellite resilience work is optical or VOD, coarse and global, and doesn't cover peat. A 2026 review says InSAR over peat monitors "ongoing degradation rather than providing early warning" (Abrams et al. 2026, p.31, verified; `abrams2026rog`, in library). The same review says, p.30: "No studies have explicitly applied early warning signal theory to detect wetland tipping points using EO data". See [07](07_ews_methods.md).
+- **The gap is real.** No early-warning or critical-slowing-down analysis of SAR or InSAR time series over peat was found. Satellite resilience work is optical or VOD, coarse and global, and doesn't cover peat. A 2026 review says InSAR over peat monitors "ongoing degradation rather than providing early warning" (`abrams2026rog`, p.31, verified). The same review says, p.30: "No studies have explicitly applied early warning signal theory to detect wetland tipping points using EO data". See [07](07_ews_methods.md).
 - **The closest prior work is partly in-house.**
   - FIRE BLANKET (NERC; Andersen, Large) set out to relate InSAR condition to the 2019 Flow Country fire, which is very likely the EGU blind-test fire (confirm). Only an abstract has appeared.
   - Andersen's Leverhulme Research Leadership Award (2020–25) covers blanket-bog resilience.
   - StAMP (NERC, Large) covers statistical change detection.
-  - Marshall et al. (EGU 2019) measured recovery after the 2018 drought.
+  - `marshall2019egu` measured recovery after the 2018 drought.
 - **A Stirling NERC studentship** (2022–26) aims at radar tools to tell whether peat is "approaching un-reversible conditions". It is a direct conceptual overlap, so check its outputs.
 - **The closest external group is Exeter** (Lees, Boulton, Lenton). Their work measures drought recovery from Sentinel-1 backscatter and recovery after burning from Sentinel-2, with ESA and ARIA tipping-point funding, but no InSAR and no forced or periodic EWS. They could be competitors or partners.
-- **The most novel idea:** bog breathing is a periodically forced oscillator, so its amplitude and phase are natural early-warning indicators (Williamson et al. 2016; Livina et al. 2013). That needs a physical model to fix the sign.
+- **The most novel idea:** bog breathing is a periodically forced oscillator, so its amplitude and phase are natural early-warning indicators (`williamson2016esd`; `livina2013tc`). That needs a physical model to fix the sign.
 - **A hard result for England.** Natural England's JP062 (2025, `williamson2025naturalengland`) found:
   - APSIS "could not quantitatively nor qualitatively reproduce" peat-camera motion at most English sites;
   - EGMS covers only 22% of England's peaty soils;

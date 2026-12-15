@@ -6,10 +6,10 @@ What the proposal builds on, what the team brings, what the local library alread
 
 ## 1. The initial research
 
-Sudakow, Andersen, Large, Bradley & Livina (2026), "Tipping point analysis of the Scottish peatlands", EGU26-8560 (`sudakow2026egu`, in library).
+Sudakow, Andersen, Large, Bradley & Livina (2026), "Tipping point analysis of the Scottish peatlands", EGU26-8560 (`sudakow2026egu`).
 
 - **Data:** InSAR surface motion with a 6–12 day revisit over about 400 km² of Scotland: "the order of hundreds of thousands of time series", combined with stakeholder GIS data.
-- **Method:** "Early Warning Indicators (EWS), adapted to multivariate data flows", based on "autocorrelations and variability of the system potential". The references are Livina et al. (2010, 2013) and Prettyman et al. (2018).
+- **Method:** "Early Warning Indicators (EWS), adapted to multivariate data flows", based on "autocorrelations and variability of the system potential". The references are `livina2010cp`, `livina2013physa` and `prettyman2018epl`.
 - **Result:** in a blind test, "the area of a large fire (60km2) in Scottish peatlands was identified", matching ground observations and MODIS-based fire tools.
 - **Framing:** methods that are "sensitive, computationally light", to "complement and augment field work", and "may be developed further to better understand peatland behaviour before and after such extreme events".
 
@@ -29,30 +29,30 @@ Sudakow, Andersen, Large, Bradley & Livina (2026), "Tipping point analysis of th
 
 **Bog breathing is a resilience mechanism.**
 
-- Bradley et al. (2022, p.262, `bradley2022esurf`) call it "one of the key self-regulating feedback mechanisms in peatland, providing resilience and maintaining function during periods of hydrological stress".
+- `bradley2022esurf` (p.262) call it "one of the key self-regulating feedback mechanisms in peatland, providing resilience and maintaining function during periods of hydrological stress".
 - Soft, wet *Sphagnum* peat peaks in December–February with a higher amplitude. Stiff, drier, degraded peat peaks in August–October.
-- Bradley et al. (2025, Table 1, `bradley2025naturescot`): "More resilient peat in good condition should have a higher amplitude".
+- `bradley2025naturescot` (Table 1): "More resilient peat in good condition should have a higher amplitude".
 
 **The seasonal cycle as an early-warning carrier.**
 
-- Williamson et al. (2016, p.313, `williamson2016esd`): for periodically forced systems, "phase lag and amplification of the system response can provide early warning signals".
+- `williamson2016esd` (p.313): for periodically forced systems, "phase lag and amplification of the system response can provide early warning signals".
 - *(Our reading.)* Bog-breathing **peak timing** is a phase lag and **amplitude** is an amplification, so the Bradley condition metrics are already, implicitly, periodic-forcing early-warning indicators. Nobody seems to have made that link explicit. This is a strong candidate for the methods core; see [EWS methods](07_ews_methods.md).
-- Livina et al. (2013, `livina2013tc`) found an abrupt rise in the amplitude of the sea-ice seasonal cycle with potential analysis. That is Valerie's own precedent for treating the seasonal amplitude as the state variable.
+- `livina2013tc` found an abrupt rise in the amplitude of the sea-ice seasonal cycle with potential analysis. That is Valerie's own precedent for treating the seasonal amplitude as the state variable.
 
 **Water-table thresholds exist in the ecological literature.**
 
-- Jassey et al. (2018, `jassey2018gcb`): a tipping point at a water level of −24 cm (plants, fungi, respiration).
-- Lamentowicz et al. (2019, `lamentowicz2019biollett`): plant communities converge at about 11.7 cm, over 2000 years of records.
+- `jassey2018gcb`: a tipping point at a water level of −24 cm (plants, fungi, respiration).
+- `lamentowicz2019biollett`: plant communities converge at about 11.7 cm, over 2000 years of records.
 - Both were found with threshold indicator taxa analysis (TITAN) and moving-window structural equation models, not with critical slowing down. See [hydrology](02_hydrology_drought_carbon.md).
 
 **Radar sees the water table.**
 
-- Toca et al. (2022, 2023, `toca2022ijrs`, `toca2023rs`):
+- `toca2022ijrs`, `toca2023rs`:
   - In the laboratory, a 17 cm drawdown produced a 7 dB drop.
-  - Near-natural Flow Country sites have the most stable backscatter (about 3–4 dB amplitude). Drained or afforested sites show swings of up to about 6 dB.
-- Asmuß et al. (2019, `asmuss2019rs`): Spearman ρ of about 0.45 between σ⁰ and water-table depth, with the link breaking down below about −0.6 m.
+  - Near-natural Flow Country sites have the most stable backscatter (about 3–4 dB amplitude). Restoration sites (formerly afforested) show swings of up to about 6 dB.
+- `asmuss2019rs`: Spearman ρ of about 0.45 between σ⁰ and water-table depth, with the link breaking down below about −0.6 m.
 
-**Fire and radar (Hrysiewicz et al., 2023, `hrysiewicz2023rse`; Ballynafagh, Ireland).**
+**Fire and radar (`hrysiewicz2023rse`; Ballynafagh, Ireland).**
 
 - VV backscatter rose after the 2019 fire.
 - Coherence, displacement and soil moisture were not noticeably affected.
@@ -61,20 +61,20 @@ Sudakow, Andersen, Large, Bradley & Livina (2026), "Tipping point analysis of th
 
 **InSAR fails in droughts.**
 
-- Marshall et al. (2022, `marshall2022rs`): "InSAR motion during drought events can be highly unreliable".
-- Bradley et al. (2022) dropped the 2018 drought from their analysis.
+- `marshall2022rs`: "InSAR motion during drought events can be highly unreliable".
+- `bradley2022esurf` dropped the 2018 drought from their analysis.
 - This is the main technical risk for any "before the fire" or "recovery from drought" study.
 
 **Hints of peat instability.**
 
-- Marshall et al. (2021, `marshall2021naturescot`): "High amplitude shows a close correspondence with areas with past evidence of peat instability" (Dalchork).
+- `marshall2021naturescot`: "High amplitude shows a close correspondence with areas with past evidence of peat instability" (Dalchork).
 - They suggest that ascending and descending orbits over failures "may provide a means of identifying early warning signs of large-scale failure". See [hydrology](02_hydrology_drought_carbon.md).
 
-**Fast change limits early warning.** Radhakrishnan et al. (2025, `radhakrishnan2025scirep`): early warnings come too late when parameters change rapidly. Fire, felling and ditch blocking are all fast.
+**Fast change limits early warning.** `radhakrishnan2025scirep`: early warnings come too late when parameters change rapidly. Fire, felling and ditch blocking are all fast.
 
 ## 4. Precursor and parallel projects named by the partner group
 
-Marshall et al. (2021, p.36–37, `marshall2021naturescot`) list:
+`marshall2021naturescot` ("Other applications"; the report has no printed page numbers) list:
 
 - **NERC "Fire Blanket":** "examining the application of InSAR condition metrics to the 2019 Flow Country Fire in order to understand how prior condition affects A) the risk and intensity of burning and B) rate of recovery post fire."
 - **Leverhulme Research Leadership Award:** "examine how events such as the 2018 drought event affected peatland resilience … identify which parts of the landscape are most vulnerable … how different peatland restoration techniques contribute to future climate resilience."
@@ -83,8 +83,8 @@ Marshall et al. (2021, p.36–37, `marshall2021naturescot`) list:
   - Source: [restoration and policy](05_restoration_policy.md).
 - **NERC Landscape Decisions grant:** "novel statistical techniques to quantify peatland condition at the landscape scale and place confidence measures on spatial and temporal changes".
   - This is **StAMP**, NE/T010118/1, 2020–22: PI Large, co-investigators Andersen, Fallaize and Dryden, with Bradley.
-  - Outputs: Mitchell et al. (2025, *JRSS C*) and NatureScot RR1308, RR1355 and RR1356.
-- **NERC InSAR ToPS:** the validation project in the Flow Country (abstract of Marshall et al. 2021): NE/P014100/1, 2017–19, PI Large.
+  - Outputs: `mitchell2025jrssc` and NatureScot RR1308 (`bradley2025naturescot`), RR1355 (`mitchell2025naturescot`) and RR1356 (`large2025naturescot`).
+- **NERC InSAR ToPS:** the validation project in the Flow Country (abstract of `marshall2021naturescot`): NE/P014100/1, 2017–19, PI Large.
 
 *(Our reading.)* These are the nearest neighbours of our idea, and some are our own collaborators' projects.
 

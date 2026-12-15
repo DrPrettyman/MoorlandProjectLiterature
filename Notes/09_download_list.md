@@ -6,12 +6,81 @@ How to add them: drop PDFs into `Literature/Unsorted/` and run `/litsort`. Items
 
 **Filed papers** are in `Literature/`. What each says that matters for the proposal is in its `evidence` field in `library.json`: see it with `lit.py ev <key>`, or search it with `lit.py search <terms>`.
 
-**Still to download by hand** (publishers or repositories block automated download):
+**Status on 15 December 2026.** The papers to get by hand (automatic download was tried and failed), the papers downloaded and waiting in `Unsorted/`, and what was not attempted. In the priority lists further down, entries marked "(filed: `key`)" are in the library; every other entry with a DOI appears in one of the lists here, except the retracted paper under *Not to cite*.
 
-- Lees et al. 2021, *STOTEN* (10.1016/j.scitotenv.2020.143312), the closest precursor. The Exeter repository refused automated download.
-- Andersen et al. 2021, EGU21-9505 (FIRE BLANKET).
-- Mahdiyasa et al. 2022, *Ecohydrology* (10.1002/eco.2361), via the Nottingham repository.
-- Not open access: Hilbert et al. 2000.
+*Read first*
+
+| Paper | DOI | Why | Problem |
+| --- | --- | --- | --- |
+| Lees et al. 2021, *Sci. Total Environ.* 761:143312 | 10.1016/j.scitotenv.2020.143312 | The closest external precursor: Sentinel-1 drought recovery as resilience | OA; the Exeter repository blocks automated download |
+| Alshammari et al. 2020, *JGR Biogeosci.* | 10.1029/2018JG004953 | Collaborators (Large, Andersen): InSAR motion characteristics vs peat condition | OA; Wiley and the Nottingham repository block automated download |
+| Mahdiyasa et al. 2022, *Ecohydrology* (MPeat) | 10.1002/eco.2361 | Nottingham's peat model; needed to fix the sign of breathing indicators (gap 4) | OA; the Nottingham repository blocks automated download |
+| Hilbert, Roulet & Moore 2000, *J. Ecol.* | 10.1046/j.1365-2745.2000.00438.x | The classic peatland bistability model (gap 7) | Paywalled |
+| Howie & Hebda 2018, *Hydrol. Process.* | 10.1002/hyp.11622 | Bog breathing as a restoration measure; flagged by three readers | Paywalled |
+| Carpenter & Brock 2006, *Ecol. Lett.* | 10.1111/j.1461-0248.2005.00877.x | Rising variance as an early warning; cited by 21 library papers | Paywalled |
+| Dakos et al. 2012, *Ecology* | 10.1890/11-0889.1 | Robustness of variance and autocorrelation; flagged by three readers | OA copy listed, download failed |
+| Zwieback et al. 2017, *IEEE TGRS* | 10.1109/TGRS.2017.2702099 | Separating soil moisture from displacement in InSAR (phase bias) | Paywalled |
+| Cigna & Sowter 2017, *Remote Sens. Environ.* | 10.1016/j.rse.2017.05.016 | Precision of ISBAS velocities and intermittent coherence | Paywalled |
+
+*Paywalled*
+
+- Wissel 1984, *Oecologia*, 10.1007/bf00384470 (the return-time law; cited by 16 library papers).
+- Guttal & Jayaprakash 2008, *Ecol. Lett.*, 10.1111/j.1461-0248.2008.01160.x.
+- Hastings & Wysham 2010, *Ecol. Lett.*, 10.1111/j.1461-0248.2010.01439.x.
+- Gallego-Sala & Prentice 2013, *Nat. Clim. Change*, 10.1038/nclimate1672.
+- Holden et al. 2011, *J. Hydrol.*, 10.1016/j.jhydrol.2011.03.010.
+- Menberu et al. 2016, *Water Resour. Res.*, 10.1002/2015WR018578.
+- Hancock et al. 2018, *Appl. Veg. Sci.*, 10.1111/avsc.12367.
+- Dieleman et al. 2015, *Glob. Change Biol.*, 10.1111/gcb.12643.
+- Kreyling et al. 2013, *Ecol. Lett.*, 10.1111/ele.12193.
+- Hoyt et al. 2020, *Nat. Geosci.*, 10.1038/s41561-020-0575-4.
+
+*Open access, but the publisher or repository blocks automated download (try a browser)*
+
+- Artz et al. 2019, *Sci. Total Environ.*, 10.1016/j.scitotenv.2018.12.327.
+- Millin-Chalabi et al. 2013, *Int. J. Remote Sens.*, 10.1080/01431161.2013.860658.
+- Lenton et al. 2022, *Phil. Trans. B*, 10.1098/rstb.2021.0383.
+- Nijp et al. 2019, *Glob. Change Biol.*, 10.1111/gcb.14591.
+- Dakos et al. 2015, *Phil. Trans. B*, 10.1098/rstb.2013.0263.
+- Foti et al. 2013, *PNAS*, 10.1073/pnas.1302558110.
+- Wieczorek et al. 2011, *Proc. R. Soc. A*, 10.1098/rspa.2010.0485.
+- Wauchope et al. 2021, *Trends Ecol. Evol.*, 10.1016/j.tree.2020.11.001.
+- Andersen et al. 2017, *Restor. Ecol.*, 10.1111/rec.12415.
+- Rinne et al. 2020, *Phil. Trans. B*, 10.1098/rstb.2019.0517.
+- Shuttleworth et al. 2019, *J. Hydrol. X*, 10.1016/j.hydroa.2018.100006.
+- Pilkington et al. 2021, *Ecol. Solut. Evid.*, 10.1002/2688-8319.12113.
+- Rydgren et al. 2025, *Ecol. Appl.*, 10.1002/eap.70138.
+- Eppinga et al. 2009, *Plant Ecol.*, 10.1007/s11258-007-9309-6.
+- Labenski et al. 2024, 10.1016/j.indic.2024.100492.
+- Little et al. 2024, *Fire Ecology*, 10.1186/s42408-024-00248-0.
+- Huang & Rein 2015, *Int. J. Wildland Fire*, 10.1071/WF14178.
+- Wilson et al. 2014, *J. Appl. Ecol.*, 10.1111/1365-2664.12173.
+- Allen & Smith 1996, *J. Climate*, 10.1175/1520-0442(1996)009<3373:MCSDIO>2.0.CO;2.
+
+*Downloaded, waiting in `Literature/Unsorted/` to be filed with `/litsort`* (recommended by the readers of library papers, 15 December 2026)
+
+- Ritchie et al. 2021, *Nature*, 10.1038/s41586-021-03263-2 (NORA postprint): overshooting tipping thresholds.
+- Sowter et al. 2013, *Remote Sens. Lett.*, 10.1080/2150704X.2013.823673 (NORA manuscript): the original ISBAS method.
+- Thompson & Sieber 2011, *IMA J. Appl. Math.*, 10.1093/imamat/hxq060 (arXiv): window and bandwidth choice for tipping prediction.
+- Boettiger & Hastings 2012, *J. R. Soc. Interface*, 10.1098/rsif.2012.0125 (arXiv): limits to detecting early warnings.
+- Boettiger & Hastings 2012, *Proc. R. Soc. B*, 10.1098/rspb.2012.2085 (arXiv): early warnings and the prosecutor's fallacy.
+- van der Bolt et al. 2021, *J. R. Soc. Interface*, 10.1098/rsif.2020.0935: no warning for slow transitions.
+- Peng et al. 1994, *Phys. Rev. E*, 10.1103/PhysRevE.49.1685: the original DFA.
+- De Zan et al. 2014, *IEEE TGRS*, 10.1109/TGRS.2013.2241069 (DLR copy): InSAR soil-moisture model (phase bias).
+- Burthe et al., *J. Appl. Ecol.* 53:666–676, 10.1111/1365-2664.12519 (NORA postprint): do indicators predict change in long-term data?
+- Evans et al. 2021, *Front. Environ. Sci.*, 10.3389/fenvs.2021.630752: peat cameras for subsidence and water table.
+- Bechtold et al. 2018, *Remote Sens.*, 10.3390/rs10040536: water-table depth from ENVISAT C-band backscatter.
+- Fibbi et al. 2026, *ESPL*, 10.1002/esp.70339 (added by the user).
+
+*Not attempted*
+
+- Smith & Boers 2023 author correction, 10.1038/s41559-024-02410-y (check whether it changes anything cited from `smith2023natecolevol`).
+- Priority 3 below: the classics are listed without DOIs, and the software (`ewstools` 10.21105/joss.05038, `kramersmoyal` 10.21105/joss.01693, `Langevin` 10.32614/CRAN.package.Langevin) and the Dryad dataset (10.5061/dryad.qjq2bvqt2; ask Andersen) are not papers.
+- *Ask the collaborators* below: not public.
+
+*Version of record to replace a preprint (needs the user's go-ahead to re-file)*
+
+- Liu et al. 2026, *Sci. Adv.*, 10.1126/sciadv.aee1916: the published version of `liu2025arxiv`.
 
 Back to the [hub](README.md).
 
@@ -24,80 +93,80 @@ Back to the [hub](README.md).
 | Paper | DOI / link | Why | Note |
 | --- | --- | --- | --- |
 | Lees, Artz, Chandler, Aspinall, Boulton, Buxton et al. 2021, *Sci. Total Environ.* 761:143312 | 10.1016/j.scitotenv.2020.143312 | Sentinel-1 backscatter as a water-table proxy and drought-recovery resilience after 2018, at Flow Country, Peak District and Dartmoor. **The nearest external work.** OA (Exeter) | [02](02_hydrology_drought_carbon.md), [07](07_ews_methods.md) |
-| Lees, Buxton, Boulton, Abrams & Lenton 2021, *Environ. Res. Commun.* 3:085003 | 10.1088/2515-7620/ac1a5f | Sentinel-2 recovery rate after heather burning or cutting on English moorland. OA | [01](01_fire.md), [03](03_vegetation_erosion.md) |
-| Abrams, Huntingford, Petrovskii, Buxton, Millman, Boulton et al. 2026, *Rev. Geophys.* | 10.1029/2025RG000900 | Review of science needs for a biosphere tipping-point EWS. States the InSAR-over-peat gap (p.31) and names the funders (ESA PREDICT, ARIA AdvanTip) | [07](07_ews_methods.md) |
-| Andersen et al. 2021, EGU21-9505 *(abstract)* | 10.5194/egusphere-egu21-9505 | FIRE BLANKET: land management, fire resilience, 2019 Flow Country fire | [01](01_fire.md) |
-| Andersen, Fernandez-Garcia, Martin-Walker, Klein, Marshall, Large et al. 2024, *Fire Ecology* | 10.1186/s42408-024-00256-0 | 2019 Flow Country fire: wet bog resilient to low-severity fire, drained bog not. OA | [01](01_fire.md) |
-| Marshall et al. 2019, EGU2019-4246 *(abstract)* | https://meetingorganizer.copernicus.org/EGU2019/EGU2019-4246.pdf | Our collaborators: InSAR and levelling recovery after the 2018 drought (~180 vs ~600 days); "thresholds beyond which blanket peatlands are not able to recover" | [02](02_hydrology_drought_carbon.md) |
-| Islam, Bradley, Sowter et al. 2022, *Mires and Peat* | 10.19189/MaP.2021.OMB.StA.2356 | APSIS-InSAR range of vertical motion before 3 Irish peat slides. OA | [02](02_hydrology_drought_carbon.md), [06](06_satellite_data.md) |
-| Walker, Boyd, Andersen & Large 2025, *Remote Sensing* | 10.3390/rs17213507 | Our collaborators: InSAR coherence vs soil moisture, water level and rain in the Flow Country, using open HyP3 processing. OA | [06](06_satellite_data.md) |
-| NatureScot RR1356 (Large, Bradley et al. 2025) and RR1355; RR1344 (Large et al. 2025, landslide susceptibility) *(reports)* | nature.scot (fetch was blocked; download by hand) | National APSIS condition product (~680,000 ha, 8 years); peat-slide susceptibility at 20 Scottish sites | [02](02_hydrology_drought_carbon.md), [06](06_satellite_data.md) |
-| Natural England JP062 (2025), "Using peat surface motion to map peatland condition" *(report)* | https://publications.naturalengland.org.uk/file/5760677820760064 | England-wide surface motion vs condition (UKCEH, UCD, Terramotion) | [06](06_satellite_data.md), [03](03_vegetation_erosion.md) |
+| Lees, Buxton, Boulton, Abrams & Lenton 2021, *Environ. Res. Commun.* 3:085003 | 10.1088/2515-7620/ac1a5f (filed: `lees2021erc`) | Sentinel-2 recovery rate after heather burning or cutting on English moorland. OA | [01](01_fire.md), [03](03_vegetation_erosion.md) |
+| Abrams, Huntingford, Petrovskii, Buxton, Millman, Boulton et al. 2026, *Rev. Geophys.* | 10.1029/2025RG000900 (filed: `abrams2026rog`) | Review of science needs for a biosphere tipping-point EWS. States the InSAR-over-peat gap (p.31) and names the funders (ESA PREDICT, ARIA AdvanTip) | [07](07_ews_methods.md) |
+| Andersen et al. 2021, EGU21-9505 *(abstract)* | 10.5194/egusphere-egu21-9505 (filed: `andersen2021egu`) | FIRE BLANKET: land management, fire resilience, 2019 Flow Country fire | [01](01_fire.md) |
+| Andersen, Fernandez-Garcia, Martin-Walker, Klein, Marshall, Large et al. 2024, *Fire Ecology* | 10.1186/s42408-024-00256-0 (filed: `andersen2024fireecol`) | 2019 Flow Country fire: wet bog resilient to low-severity fire, drained bog not. OA | [01](01_fire.md) |
+| Marshall et al. 2019, EGU2019-4246 *(abstract)* | https://meetingorganizer.copernicus.org/EGU2019/EGU2019-4246.pdf (filed: `marshall2019egu`) | Our collaborators: InSAR and levelling recovery after the 2018 drought (~180 vs ~600 days); "thresholds beyond which blanket peatlands are not able to recover" | [02](02_hydrology_drought_carbon.md) |
+| Islam, Bradley, Sowter et al. 2022, *Mires and Peat* | 10.19189/MaP.2021.OMB.StA.2356 (filed: `islam2022mires`) | APSIS-InSAR range of vertical motion before 3 Irish peat slides. OA | [02](02_hydrology_drought_carbon.md), [06](06_satellite_data.md) |
+| Walker, Boyd, Andersen & Large 2025, *Remote Sensing* | 10.3390/rs17213507 (filed: `walker2025rs`) | Our collaborators: InSAR coherence vs soil moisture, water level and rain in the Flow Country, using open HyP3 processing. OA | [06](06_satellite_data.md) |
+| NatureScot RR1356 (Large, Bradley et al. 2025) and RR1355; RR1344 (Large et al. 2025, landslide susceptibility) *(reports)* | filed: RR1356 `large2025naturescot`, RR1355 `mitchell2025naturescot`, RR1344 `large2025naturescotb` | National APSIS condition product (~680,000 ha, 8 years); peat-slide susceptibility at 20 Scottish sites | [02](02_hydrology_drought_carbon.md), [06](06_satellite_data.md) |
+| Natural England JP062 (2025), "Using peat surface motion to map peatland condition" *(report)* | https://publications.naturalengland.org.uk/file/5760677820760064 (filed: `williamson2025naturalengland`) | England-wide surface motion vs condition (UKCEH, UCD, Terramotion) | [06](06_satellite_data.md), [03](03_vegetation_erosion.md) |
 
 ### Motivation: recent fires
 
 | Paper | DOI / link | Why |
 | --- | --- | --- |
-| Schoenecker, Baur, Kohli, Baker, Jones, Veraverbeke et al. 2026, *Nat. Geosci.* | 10.1038/s41561-026-01994-3 | Dava Moor 2025 "megafire": peat carbon losses. UEA eprint 103126 (OA) |
-| Baker et al. 2026, Research Square preprint | 10.21203/rs.3.rs-10626235/v1 | Langdale Moor 2025: burn depth and carbon |
-| Baker et al. 2025, *Environ. Res. Lett.* | 10.1088/1748-9326/adafc6 | Spikes in UK wildfire emissions driven by peatland fires |
-| Naszarkowski et al. 2024, *Sci. Total Environ.* 931:172746 | 10.1016/j.scitotenv.2024.172746 | Severity drivers at 92 Scottish wildfires (dNBR) |
+| Schoenecker, Baur, Kohli, Baker, Jones, Veraverbeke et al. 2026, *Nat. Geosci.* | 10.1038/s41561-026-01994-3 (filed: `schoenecker2026natgeo`) | Dava Moor 2025 "megafire": peat carbon losses. UEA eprint 103126 (OA) |
+| Baker et al. 2026, Research Square preprint | 10.21203/rs.3.rs-10626235/v1 (filed: `baker2026rsquare`) | Langdale Moor 2025: burn depth and carbon |
+| Baker et al. 2025, *Environ. Res. Lett.* | 10.1088/1748-9326/adafc6 (filed: `baker2025erl`) | Spikes in UK wildfire emissions driven by peatland fires |
+| Naszarkowski et al. 2024, *Sci. Total Environ.* 931:172746 | 10.1016/j.scitotenv.2024.172746 (filed: `naszarkowski2024stoten`) | Severity drivers at 92 Scottish wildfires (dNBR) |
 
 ### Methods: satellite resilience and its pitfalls
 
 | Paper | DOI | Why |
 | --- | --- | --- |
-| Smith, Traxl & Boers 2022, *Nat. Clim. Change* | 10.1038/s41558-022-01352-2 | AR(1) vs empirical recovery rate, globally: the validation logic we need |
-| Smith & Boers 2023, *Nat. Ecol. Evol.* | 10.1038/s41559-023-02194-7 | Where optical resilience estimates are reliable (and an author correction: 10.1038/s41559-024-02410-y) |
-| Smith et al. 2023, *Earth Syst. Dynam.* 14:173 | 10.5194/esd-14-173-2023 | Switching between sensors biases resilience estimates (Sentinel-1A/B/C/D) |
+| Smith, Traxl & Boers 2022, *Nat. Clim. Change* | 10.1038/s41558-022-01352-2 (filed: `smith2022natclim`) | AR(1) vs empirical recovery rate, globally: the validation logic we need |
+| Smith & Boers 2023, *Nat. Ecol. Evol.* | 10.1038/s41559-023-02194-7 (filed: `smith2023natecolevol`) | Where optical resilience estimates are reliable (and an author correction: 10.1038/s41559-024-02410-y) |
+| Smith et al. 2023, *Earth Syst. Dynam.* 14:173 | 10.5194/esd-14-173-2023 (filed: `smith2023esd`) | Switching between sensors biases resilience estimates (Sentinel-1A/B/C/D) |
 | Liu et al. 2026, *Sci. Adv.* | 10.1126/sciadv.aee1916 | Data gaps and outliers distort CSD-based resilience estimates (InSAR drought gaps) |
-| Morr & Boers 2024, *Phys. Rev. X* | 10.1103/PhysRevX.14.021037 | Critical transitions in systems driven by red noise (weather forcing) |
-| Clarke, Huntingford, Ritchie & Cox 2023, *Environ. Res. Lett.* 18:035006 (ROSA) | DOI not captured; NORA eprint 535448 | Ratio-of-spectra EWS, robust to forcing |
-| Bathiany et al. 2024, *Surv. Geophys.* | 10.1007/s10712-024-09833-z | Review of EO resilience monitoring (no peat: a gap) |
-| Clarke et al. 2026, *J. Phys. Complexity* | 10.1088/2632-072X/ae6217 | When spatial EWS beat temporal ones |
-| Dakos et al. 2024, *Earth Syst. Dynam.* | 10.5194/esd-15-1117-2024 | Review of tipping detection; hindsight bias |
+| Morr & Boers 2024, *Phys. Rev. X* | 10.1103/PhysRevX.14.021037 (filed: `morr2024prx`) | Critical transitions in systems driven by red noise (weather forcing) |
+| Clarke, Huntingford, Ritchie & Cox 2023, *Environ. Res. Lett.* 18:035006 (ROSA) | 10.1088/1748-9326/acbc8d (filed: `clarke2023erl`) | Ratio-of-spectra EWS, robust to forcing |
+| Bathiany et al. 2024, *Surv. Geophys.* | 10.1007/s10712-024-09833-z (filed: `bathiany2025survgeophys`) | Review of EO resilience monitoring (no peat: a gap) |
+| Clarke et al. 2026, *J. Phys. Complexity* | 10.1088/2632-072X/ae6217 (filed: `clarke2026jpcomplex`) | When spatial EWS beat temporal ones |
+| Dakos et al. 2024, *Earth Syst. Dynam.* | 10.5194/esd-15-1117-2024 (filed: `dakos2024esd`) | Review of tipping detection; hindsight bias |
 
 ### Peat dynamics and bistability
 
 | Paper | DOI | Why |
 | --- | --- | --- |
 | Hilbert, Roulet & Moore 2000, *J. Ecol.* | 10.1046/j.1365-2745.2000.00438.x | Peatlands as dynamical systems: the classic bistability model |
-| Waddington et al. 2015, *Ecohydrology* | 10.1002/eco.1493 | Hydrological feedbacks in northern peatlands |
+| Waddington et al. 2015, *Ecohydrology* | 10.1002/eco.1493 (filed: `waddington2015ecohydrol`) | Hydrological feedbacks in northern peatlands |
 | Mahdiyasa et al. 2022, *Ecohydrology* (MPeat) | 10.1002/eco.2361 | Nottingham's coupled mechanical–ecohydrological peat model |
-| Mahdiyasa et al. 2023, *Ecol. Model.* | 10.1016/j.ecolmodel.2023.110299 | Mechanical feedbacks and peat response to disturbance (including fire) |
-| Evans et al. 2021, *Nature* | 10.1038/s41586-021-03523-1 | Water table controls GHG emissions: breakpoints |
-| Kettridge et al. 2015, *Sci. Rep.* | 10.1038/srep08063 | A moderate water-table drop raises vulnerability to severe fire: the fire regime shift |
-| van der Velde et al. 2021, *PNAS* | 10.1073/pnas.2101742118 | Emerging forest–peatland bistability in Europe |
+| Mahdiyasa et al. 2023, *Ecol. Model.* | 10.1016/j.ecolmodel.2023.110299 (filed: `mahdiyasa2023ecolmodel`) | Mechanical feedbacks and peat response to disturbance (including fire) |
+| Evans et al. 2021, *Nature* | 10.1038/s41586-021-03523-1 (filed: `evans2021nature`) | Water table controls GHG emissions: breakpoints |
+| Kettridge et al. 2015, *Sci. Rep.* | 10.1038/srep08063 (filed: `kettridge2015scirep`) | A moderate water-table drop raises vulnerability to severe fire: the fire regime shift |
+| van der Velde et al. 2021, *PNAS* | 10.1073/pnas.2101742118 (filed: `vandervelde2021pnas`) | Emerging forest–peatland bistability in Europe |
 
 ### Data processing (for the open pipeline and gap 6)
 
 | Paper | DOI | Why |
 | --- | --- | --- |
-| Hrysiewicz et al. 2024, *Remote Sens. Environ.* | 10.1016/j.rse.2024.114232 | InSAR displacement on peat validated against ground data. OA (NORA) |
-| Maghsoudi et al. 2022, *RSE* | 10.1016/j.rse.2022.113022 | Phase bias in short multilooked interferograms, and its correction. OA |
-| Zheng et al. 2022, *IEEE TGRS* | 10.1109/TGRS.2022.3167648 | Closure phase and systematic bias |
-| Staniewicz et al. 2024, *JOSS* (dolphin) | 10.21105/joss.06997 | Open PS/DS phase-linking software |
+| Hrysiewicz et al. 2024, *Remote Sens. Environ.* | 10.1016/j.rse.2024.114232 (filed: `hrysiewicz2024rse`) | InSAR displacement on peat validated against ground data. OA (NORA) |
+| Maghsoudi et al. 2022, *RSE* | 10.1016/j.rse.2022.113022 (filed: `maghsoudi2022rse`) | Phase bias in short multilooked interferograms, and its correction. OA |
+| Zheng et al. 2022, *IEEE TGRS* | 10.1109/TGRS.2022.3167648 (filed: `zheng2022tgrs`) | Closure phase and systematic bias |
+| Staniewicz et al. 2024, *JOSS* (dolphin) | 10.21105/joss.06997 (filed: `staniewicz2024joss`) | Open PS/DS phase-linking software |
 
 ### Restoration and monitoring (added from [05](05_restoration_policy.md))
 
 | Paper | DOI | Why |
 | --- | --- | --- |
-| Mitchell et al. 2024/25, *J. R. Stat. Soc. C* | 10.1093/jrsssc/qlae060 | StAMP output: object-oriented data analysis of peat surface-motion time series. Our collaborators' statistics |
-| Reynolds, Mota & Nightingale 2025, *Front. Environ. Sci.* | 10.3389/fenvs.2025.1685165 | NPL review of open satellite data for UK peat restoration monitoring (Valerie's institution) |
-| Kreyling et al. 2021, *Nat. Commun.* | 10.1038/s41467-021-25619-y | Rewetting does not return drained fens to their old selves: hysteresis |
-| Loisel & Gallego-Sala 2022, *Commun. Earth Environ.* | 10.1038/s43247-022-00547-x | Ecological resilience of restored peatlands to climate change |
-| Allan et al. 2023/24, *Restor. Ecol.* | 10.1111/rec.14015 | Meta-analysis: time to recover vegetation by technique |
-| Alderson et al. 2019, *STOTEN* | 10.1016/j.scitotenv.2019.02.095 | Trajectories of change in restored blanket peat (South Pennines) |
+| Mitchell et al. 2024/25, *J. R. Stat. Soc. C* | 10.1093/jrsssc/qlae060 (filed: `mitchell2025jrssc`) | StAMP output: object-oriented data analysis of peat surface-motion time series. Our collaborators' statistics |
+| Reynolds, Mota & Nightingale 2025, *Front. Environ. Sci.* | 10.3389/fenvs.2025.1685165 (filed: `reynolds2025fenvs`) | NPL review of open satellite data for UK peat restoration monitoring (Valerie's institution) |
+| Kreyling et al. 2021, *Nat. Commun.* | 10.1038/s41467-021-25619-y (filed: `kreyling2021natcomms`) | Rewetting does not return drained fens to their old selves: hysteresis |
+| Loisel & Gallego-Sala 2022, *Commun. Earth Environ.* | 10.1038/s43247-022-00547-x (filed: `loisel2022cee`) | Ecological resilience of restored peatlands to climate change |
+| Allan et al. 2023/24, *Restor. Ecol.* | 10.1111/rec.14015 (filed: `allan2024restecol`) | Meta-analysis: time to recover vegetation by technique |
+| Alderson et al. 2019, *STOTEN* | 10.1016/j.scitotenv.2019.02.095 (filed: `alderson2019stoten`) | Trajectories of change in restored blanket peat (South Pennines) |
 
 ## Priority 2: soon
 
 **Fire**
-- Millard et al. 2022, *RSE*, 10.1016/j.rse.2022.113329: seasonally decomposed Sentinel-1 as a peat-fire vulnerability indicator (Canada).
-- Naszarkowski et al. 2025, *Ecol. Evol.*, 10.1002/ece3.71791.
-- Ivison et al. 2025, *Commun. Earth Environ.*, 10.1038/s43247-025-02746-8: a heatwave harmonised fuel-moisture drivers.
-- Wilkinson et al. 2023, *Nat. Clim. Change*, 10.1038/s41558-023-01657-w.
-- Wilkinson et al. 2020, *ERL*, 10.1088/1748-9326/aba7e8.
-- Davies et al. 2016, *Phil. Trans. B*, 10.1098/rstb.2015.0342: the muirburn evidence debate.
+- Millard et al. 2022, *RSE*, 10.1016/j.rse.2022.113329 (filed: `millard2022rse`): seasonally decomposed Sentinel-1 as a peat-fire vulnerability indicator (Canada).
+- Naszarkowski et al. 2025, *Ecol. Evol.*, 10.1002/ece3.71791 (filed: `naszarkowski2025ecolevol`).
+- Ivison et al. 2025, *Commun. Earth Environ.*, 10.1038/s43247-025-02746-8 (filed: `ivison2025cee`): a heatwave harmonised fuel-moisture drivers.
+- Wilkinson et al. 2023, *Nat. Clim. Change*, 10.1038/s41558-023-01657-w (filed: `wilkinson2023natclim`).
+- Wilkinson et al. 2020, *ERL*, 10.1088/1748-9326/aba7e8 (filed: `wilkinson2020erl`).
+- Davies et al. 2016, *Phil. Trans. B*, 10.1098/rstb.2015.0342 (filed: `davies2016ptrsb`): the muirburn evidence debate.
 - Labenski et al. 2024, *Ecol. Indic.*, 10.1016/j.indic.2024.100492.
 - Little et al. 2024, *Fire Ecology*, 10.1186/s42408-024-00248-0.
 - Huang & Rein 2015, *Int. J. Wildland Fire*, 10.1071/WF14178: critical moisture for peat smouldering.
@@ -105,59 +174,59 @@ Back to the [hub](README.md).
 
 **Hydrology, drought, carbon**
 - Rinne et al. 2020, *Phil. Trans. B*, 10.1098/rstb.2019.0517.
-- Furukawa et al. 2025, *Ecohydrology*, 10.1002/eco.70158.
-- Swindles et al. 2019, *Nat. Geosci.*, 10.1038/s41561-019-0462-z.
-- Loisel et al. 2021, *Nat. Clim. Change*, 10.1038/s41558-020-00944-0.
+- Furukawa et al. 2025, *Ecohydrology*, 10.1002/eco.70158 (filed: `furukawa2025ecohydrol`).
+- Swindles et al. 2019, *Nat. Geosci.*, 10.1038/s41561-019-0462-z (filed: `swindles2019natgeo`).
+- Loisel et al. 2021, *Nat. Clim. Change*, 10.1038/s41558-020-00944-0 (filed: `loisel2021natclim`).
 - Gallego-Sala & Prentice 2013, *Nat. Clim. Change*, 10.1038/nclimate1672.
-- Ferretto et al. 2019, *Reg. Environ. Change*, 10.1007/s10113-019-01550-3.
-- Mahdiyasa et al. 2024 (MPeat2D), *Earth Surf. Dynam.*, 10.5194/esurf-12-929-2024.
-- Helfter et al. 2015, *Biogeosciences*, 10.5194/bg-12-1799-2015 (Auchencorth Moss).
-- Morris et al. 2015, *GRL*, 10.1002/2015GL066824.
+- Ferretto et al. 2019, *Reg. Environ. Change*, 10.1007/s10113-019-01550-3 (filed: `ferretto2019regenvchange`).
+- Mahdiyasa et al. 2024 (MPeat2D), *Earth Surf. Dynam.*, 10.5194/esurf-12-929-2024 (filed: `mahdiyasa2024esurf`).
+- Helfter et al. 2015, *Biogeosciences*, 10.5194/bg-12-1799-2015 (filed: `helfter2015bg`) (Auchencorth Moss).
+- Morris et al. 2015, *GRL*, 10.1002/2015GL066824 (filed: `morris2015grl`).
 - Howie & Hebda 2018, *Hydrol. Process.*, 10.1002/hyp.11622: bog breathing as a measure.
-- Morton & Heinemeyer 2019, *Wetl. Ecol. Manag.*, 10.1007/s11273-019-09672-5.
+- Morton & Heinemeyer 2019, *Wetl. Ecol. Manag.*, 10.1007/s11273-019-09672-5 (filed: `morton2019wem`).
 
 **Vegetation, erosion, restoration**
 - Andersen et al. 2017, *Restor. Ecol.*, 10.1111/rec.12415: progress and challenges of peatland restoration in Western Europe.
 - Shuttleworth et al. 2019, *J. Hydrol. X*, 10.1016/j.hydroa.2018.100006.
 - Menberu et al. 2016, *WRR*, 10.1002/2015WR018578: water-table changes after restoration (Finland, BACI).
 - Wauchope et al. 2021, *TREE*, 10.1016/j.tree.2020.11.001: evaluating impact with time-series data (BACI, synthetic control).
-- Gatis et al. 2023, *Sci. Rep.*, 10.1038/s41598-023-40285-4: Exmoor restoration and water storage.
+- Gatis et al. 2023, *Sci. Rep.*, 10.1038/s41598-023-40285-4 (filed: `gatis2023scirep`): Exmoor restoration and water storage.
 - Eppinga et al. 2009, *Plant Ecol.*, 10.1007/s11258-007-9309-6.
 - Dieleman et al. 2015, *GCB*, 10.1111/gcb.12643: *Sphagnum*-to-graminoid shift.
 - Pilkington et al. 2021, *Ecol. Solut. Evid.*, 10.1002/2688-8319.12113 (*Molinia*).
-- Evans & Lindsay 2010, *Clim. Res.*, 10.3354/cr00887: gullying turns sink into source.
+- Evans & Lindsay 2010, *Clim. Res.*, 10.3354/cr00887 (filed: `evans2010climres`): gullying turns sink into source.
 - Trippier et al. 2021, JNCC Report 674 *(report)*, https://hub.jncc.gov.uk/assets/66e8cb57-0113-4eea-82d0-1c26b20513eb: Sentinel-2 bare-peat change.
 - Artz et al. 2019, *STOTEN*, 10.1016/j.scitotenv.2018.12.327: Scottish peat condition from EO.
-- Rietkerk et al. 2021, *Science*, 10.1126/science.abj0359: patterns can let systems evade tipping.
+- Rietkerk et al. 2021, *Science*, 10.1126/science.abj0359 (filed: `rietkerk2021science`): patterns can let systems evade tipping.
 - Hancock et al. 2018, *Appl. Veg. Sci.*, 10.1111/avsc.12367: Flow Country restoration vegetation.
 - Rydgren et al. 2025, *Ecol. Appl.*, 10.1002/eap.70138: recovery time of formerly afforested bog.
 - Hughes et al. 2025, *J. Appl. Ecol.* 62:2357 (forest-to-bog BACI; DOI not found), https://pure.uhi.ac.uk/en/publications/hydrological-and-vegetation-change-during-peatland-restoration-at/. Data: Dryad 10.5061/dryad.qjq2bvqt2. Ask Andersen.
 
 **Wildlife (motivation)**
-- Carroll et al. 2015, *Nat. Commun.*, 10.1038/ncomms8851: water table → craneflies → birds.
+- Carroll et al. 2015, *Nat. Commun.*, 10.1038/ncomms8851 (filed: `carroll2015natcomms`): water table → craneflies → birds.
 - Wilson et al. 2014, *J. Appl. Ecol.*, 10.1111/1365-2664.12173: forest-edge effects on waders.
 
 **EWS methods**
-- Boers 2021, *Nat. Clim. Change*, 10.1038/s41558-021-01097-4: restoring-rate estimation.
+- Boers 2021, *Nat. Clim. Change*, 10.1038/s41558-021-01097-4 (filed: `boers2021natclim`): restoring-rate estimation.
 - Nijp et al. 2019, *GCB*, 10.1111/gcb.14591: spatial EWS in real landscapes.
-- Majumder et al. 2019, *Ecology*, 10.1002/ecy.2722: thresholds from spatial data.
+- Majumder et al. 2019, *Ecology*, 10.1002/ecy.2722 (filed: `majumder2019ecology`): thresholds from spatial data.
 - Lenton et al. 2022, *Phil. Trans. B*, 10.1098/rstb.2021.0383: a resilience-sensing system.
-- Huntingford et al. 2026, EGUsphere, 10.5194/egusphere-2026-5606: process-informed EWS (open for comment until 19 January 2027).
+- Huntingford et al. 2026, EGUsphere, 10.5194/egusphere-2026-5606 (filed: `huntingford2026egusphere`): process-informed EWS (open for comment until 19 January 2027).
 - Du Plessis et al. 2026, arXiv:2610.01677: forecast skill of EWS.
-- Dini et al. 2026, *NHESS*, 10.5194/nhess-26-863-2026: InSAR coherence precursors to slope failure.
+- Dini et al. 2026, *NHESS*, 10.5194/nhess-26-863-2026 (filed: `dini2026nhess`): InSAR coherence precursors to slope failure.
 - Das, Priyadarshana & Grebby 2023, arXiv:2302.00781: InSAR precursors of a tailings-dam failure.
 
 **Satellite data**
-- Alshammari et al. 2018, *Remote Sensing*, 10.3390/rs10071103.
+- Alshammari et al. 2018, *Remote Sensing*, 10.3390/rs10071103 (filed: `alshammari2018rs`).
 - Alshammari et al. 2020, *JGR Biogeosci.*, 10.1029/2018JG004953.
-- Tampuu et al. 2020, *Remote Sensing*, 10.3390/rs12101566.
+- Tampuu et al. 2020, *Remote Sensing*, 10.3390/rs12101566 (filed: `tampuu2020rs`).
 - Cigna & Sowter 2017, *RSE*, 10.1016/j.rse.2017.05.016.
-- Ansari, De Zan & Parizzi 2021, *IEEE TGRS*, 10.1109/TGRS.2020.3003421.
-- Crosetto et al. 2026, *RSE*, 10.1016/j.rse.2026.115389 (EGMS decade).
-- Mleczko et al. 2025, *RSE*, 10.1016/j.rse.2025.115009: tropical peat hydrology and C-band SBAS.
+- Ansari, De Zan & Parizzi 2021, *IEEE TGRS*, 10.1109/TGRS.2020.3003421 (filed: `ansari2021tgrs`).
+- Crosetto et al. 2026, *RSE*, 10.1016/j.rse.2026.115389 (filed: `crosetto2026rse`) (EGMS decade).
+- Mleczko et al. 2025, *RSE*, 10.1016/j.rse.2025.115009 (filed: `mleczko2025rse`): tropical peat hydrology and C-band SBAS.
 - Hoyt et al. 2020, *Nat. Geosci.*, 10.1038/s41561-020-0575-4.
-- Williamson et al. 2026, *Sustain. Environ.*, 10.1080/27658511.2026.2735759: MRV of peat water table.
-- Fibbi et al. 2026, *ESPL*: EGMS peat breathing across Great Britain (DOI to find).
+- Williamson et al. 2026, *Sustain. Environ.*, 10.1080/27658511.2026.2735759 (filed: `williamson2026sustenv`): MRV of peat water table.
+- Fibbi et al. 2026, *ESPL*, 10.1002/esp.70339: "Detecting peat-like behaviour areas using European Ground Motion Service data" (in `Unsorted/`, to be filed).
 
 ## Priority 3: background and classics
 
