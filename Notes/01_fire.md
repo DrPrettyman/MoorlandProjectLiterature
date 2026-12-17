@@ -8,7 +8,7 @@ Fire is the clearest **abrupt, observable disturbance** on UK peat moorland, and
 
 The literature agrees on four points:
 
-- **Severity depends on prior peat condition.** Drained and degraded peat burns deeper. This was shown in the 2019 Flow Country fire (`andersen2024fireecol`), in boreal peat (`kettridge2015scirep`; `wilkinson2020erl`; `wilkinson2023natclim`), and in modelling of peat emissions (`baker2025erl`).
+- **Severity depends on prior peat condition.** Drained and degraded peat burns deeper. This was shown in the 2019 Flow Country fire (`andersen2024fireecol`), in boreal peat (`kettridge2015scirep`), and in modelling of peat emissions (`baker2025erl`; `wilkinson2023natclim`, which takes the effect of degradation from other studies). Separately, shallow peat loses a larger share of its profile than deep peat (`wilkinson2020erl`, Ontario).
 - **Low-severity fire on wet bog is usually recovered from within about 20–25 years**, so it is not a regime shift (`andersen2024fireecol`; `naszarkowski2025ecolevol`).
 - **Severe fire on drained peat can flip a bog to a shrub/grass, non-accumulating state.** This is the best-documented fire regime shift (`kettridge2015scirep`, boreal).
 - **Optical dNBR measures vegetation consumption, not peat loss.** It explains little of the variation in severity (R² = 0.25 at 92 Scottish sites; `naszarkowski2024stoten`).
