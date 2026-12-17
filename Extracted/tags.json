@@ -10,15 +10,19 @@
     "flickering": "Flickering, bimodality, skewness and kurtosis, noise-induced transitions between states",
     "forced-ews": "EWS in systems driven by external forcing or coloured (e.g. rainfall) noise; removing the forcing (gap 2)",
     "rate-tipping": "Rapid or rate-induced change; what EWS cannot anticipate (gap 4)",
+    "timescales": "Slow-fast dynamics and timescale separation: the system's response time vs forcing rate, record length and sampling interval; transients and temporary threshold overshoots",
     "multivariate-ews": "EWS from several variables at once: PCA/EOF projections, covariance, dimension reduction (gap 5)",
     "spatial-ews": "Spatial indicators: spatial variance, skewness, correlation, patch-size distributions (gap 5)",
     "spatial-dynamics": "Spatially extended dynamics: dispersal, spatial heterogeneity, facilitation, self-organised patterns, and how they shape tipping",
-    "ews-robustness": "Testing EWS: significance, surrogate data, Kendall tau, window and detrending choices, false alarms",
+    "ews-robustness": "Testing EWS: significance, surrogate data, Kendall tau, window and detrending choices (error rates themselves: false-alarms)",
+    "false-alarms": "False-alarm and missed-detection rates: ROC curves, power, and validation designs that bias them (e.g. testing only systems that tipped)",
+    "ews-data-artefacts": "Processing or sampling choices that create or hide autocorrelation or trends: interpolation, gap-filling, smoothing, detrending, aggregation, irregular or intermittent sampling",
     "ml-ews": "Machine-learning or deep-learning detection and forecasting of transitions",
     "recovery-rate": "Resilience measured directly: recovery rate after shocks, resistance vs resilience (gap 3)",
     "rs-resilience": "Resilience or EWS computed from satellite time series (vegetation indices, radar, SIF)",
     "change-detection": "Detecting that an abrupt change or regime shift has already happened: change points, breaks (BFAST), anomaly detection (gap 1)",
-    "tipping-theory": "Tipping points, bifurcations and alternative stable states as theory or concept"
+    "tipping-theory": "Tipping points, bifurcations and alternative stable states as theory or concept",
+    "tipping-prediction": "Forecasting when, or how likely, a transition is: extrapolating indicators, escape-time and transition-probability estimates, their biases"
   },
   "other-methods": {
     "time-series": "General time-series analysis: trends, seasonal/harmonic fits, decomposition, autocorrelation handling",
@@ -50,7 +54,8 @@
     "climate-data": "Weather and climate inputs: rainfall, temperature, drought indices, reanalysis (ERA5, HadUK-Grid)",
     "field-data": "Ground measurements: water-table dipwells, levelling, cameras, flux towers, vegetation surveys",
     "gis-ancillary": "Maps and GIS layers: peat extent and depth maps, land cover, restoration registers, stakeholder data",
-    "data-product": "Describes a dataset or product: EGMS, LiCSAR, MODIS fire products, national peat maps"
+    "data-product": "Describes a dataset or product: EGMS, LiCSAR, MODIS fire products, national peat maps",
+    "insar-validation": "Satellite motion or backscatter checked against independent ground or reference data: levelling, cameras, GNSS, dipwells, other InSAR products"
   },
   "peat-science": {
     "bog-breathing": "Peat surface oscillation: amplitude, timing, mechanism",
@@ -59,7 +64,9 @@
     "subsidence": "Long-term peat surface lowering: oxidation, compaction, wastage",
     "peat-carbon": "Carbon storage, greenhouse-gas fluxes and emissions",
     "peat-ecology": "Vegetation and microforms: Sphagnum, Molinia, heather, pools, hummocks and hollows",
+    "biodiversity": "Wildlife and biodiversity on peatlands: birds, invertebrates, species of conservation concern, habitat for them",
     "peat-condition": "Condition and degradation classes; mapping and assessing peat condition",
+    "peat-mapping": "Mapping where peat is: extent, depth, thickness and inventories (condition goes under peat-condition)",
     "peat-tipping": "Thresholds and tipping points in peatland ecosystems specifically (e.g. water-table thresholds)",
     "palaeo-peat": "Long-term peat records: palaeoecology, peat cores, Holocene development",
     "erosion": "Peat erosion: gullies, hagging, bare peat",
@@ -67,6 +74,7 @@
   },
   "disturbance-management": {
     "fire": "Wildfire: burn scars, burn severity, detection, smouldering, fire emissions",
+    "fire-danger": "Fire risk before a fire: fuel and peat moisture, ignition and smouldering thresholds, fire weather and fire-danger rating, the pre-fire state",
     "prescribed-burning": "Managed burning (muirburn, heather burning) and its regulation",
     "drought": "Drought and dry-summer effects",
     "extreme-weather": "Other extremes: heatwaves, storms, extreme rainfall, frost",
@@ -88,6 +96,7 @@
     "boreal-arctic": "Boreal and Arctic peatlands: Canada, Fennoscandia, Russia, Alaska",
     "tropical-peat": "Tropical peatlands: South-East Asia, Congo Basin, Amazon",
     "global": "Global or multi-region studies",
+    "other-wetlands": "Non-peat wetlands and lakes as study systems or analogues: marshes, the Everglades, lakes, tidal wetlands",
     "uk": "UK-wide or national studies (UK, Great Britain, England-, Scotland- or Wales-wide) with no single focus site"
   },
   "context": {
@@ -97,6 +106,7 @@
     "palaeoclimate": "Palaeoclimate and deep-time records, including mass extinctions",
     "other-applications": "Transition methods applied outside the environment or to other hazards: cyclones, engineering, medicine, finance",
     "policy": "Policy, regulation, targets and funding schemes: motivation for the proposal",
+    "ecosystem-services": "Ecosystem services beyond carbon: flood regulation and natural flood management, water supply and quality, and their value",
     "monitoring-schemes": "Operational monitoring and reporting: condition assessment, MRV, Peatland Code, inventories",
     "stakeholders": "Land managers, agencies and end users; co-production and pathways to impact",
     "open-science": "Open-source software, open data and reproducibility",

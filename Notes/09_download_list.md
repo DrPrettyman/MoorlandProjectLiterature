@@ -13,12 +13,9 @@ How to add them: drop PDFs into `Literature/Unsorted/` and run `/litsort`. Items
 | Paper | DOI | Why | Problem |
 | --- | --- | --- | --- |
 | Lees et al. 2021, *Sci. Total Environ.* 761:143312 | [10.1016/j.scitotenv.2020.143312](https://doi.org/10.1016/j.scitotenv.2020.143312) | The closest external precursor: Sentinel-1 drought recovery as resilience | OA; the Exeter repository blocks automated download |
-| Alshammari et al. 2020, *JGR Biogeosci.* | [10.1029/2018JG004953](https://doi.org/10.1029/2018JG004953) | Collaborators (Large, Andersen): InSAR motion characteristics vs peat condition | OA; Wiley and the Nottingham repository block automated download |
 | Mahdiyasa et al. 2022, *Ecohydrology* (MPeat) | [10.1002/eco.2361](https://doi.org/10.1002/eco.2361) | Nottingham's peat model; needed to fix the sign of breathing indicators (gap 4) | OA; the Nottingham repository blocks automated download |
-| Hilbert, Roulet & Moore 2000, *J. Ecol.* | [10.1046/j.1365-2745.2000.00438.x](https://doi.org/10.1046/j.1365-2745.2000.00438.x) | The classic peatland bistability model (gap 7) | Paywalled |
 | Howie & Hebda 2018, *Hydrol. Process.* | [10.1002/hyp.11622](https://doi.org/10.1002/hyp.11622) | Bog breathing as a restoration measure; flagged by three readers | Paywalled |
 | Carpenter & Brock 2006, *Ecol. Lett.* | [10.1111/j.1461-0248.2005.00877.x](https://doi.org/10.1111/j.1461-0248.2005.00877.x) | Rising variance as an early warning; cited by 21 library papers | Paywalled |
-| Dakos et al. 2012, *Ecology* | [10.1890/11-0889.1](https://doi.org/10.1890/11-0889.1) | Robustness of variance and autocorrelation; flagged by three readers | OA copy listed, download failed |
 | Zwieback et al. 2017, *IEEE TGRS* | [10.1109/TGRS.2017.2702099](https://doi.org/10.1109/TGRS.2017.2702099) | Separating soil moisture from displacement in InSAR (phase bias) | Paywalled |
 | Cigna & Sowter 2017, *Remote Sens. Environ.* | [10.1016/j.rse.2017.05.016](https://doi.org/10.1016/j.rse.2017.05.016) | Precision of ISBAS velocities and intermittent coherence | Paywalled |
 
@@ -39,41 +36,39 @@ How to add them: drop PDFs into `Literature/Unsorted/` and run `/litsort`. Items
 
 - Artz et al. 2019, *Sci. Total Environ.*, [10.1016/j.scitotenv.2018.12.327](https://doi.org/10.1016/j.scitotenv.2018.12.327).
 - Millin-Chalabi et al. 2013, *Int. J. Remote Sens.*, [10.1080/01431161.2013.860658](https://doi.org/10.1080/01431161.2013.860658).
-- Lenton et al. 2022, *Phil. Trans. B*, [10.1098/rstb.2021.0383](https://doi.org/10.1098/rstb.2021.0383).
-- Nijp et al. 2019, *Glob. Change Biol.*, [10.1111/gcb.14591](https://doi.org/10.1111/gcb.14591).
 - Dakos et al. 2015, *Phil. Trans. B*, [10.1098/rstb.2013.0263](https://doi.org/10.1098/rstb.2013.0263).
-- Foti et al. 2013, *PNAS*, [10.1073/pnas.1302558110](https://doi.org/10.1073/pnas.1302558110).
-- Wieczorek et al. 2011, *Proc. R. Soc. A*, [10.1098/rspa.2010.0485](https://doi.org/10.1098/rspa.2010.0485).
-- Wauchope et al. 2021, *Trends Ecol. Evol.*, [10.1016/j.tree.2020.11.001](https://doi.org/10.1016/j.tree.2020.11.001).
 - Andersen et al. 2017, *Restor. Ecol.*, [10.1111/rec.12415](https://doi.org/10.1111/rec.12415).
-- Rinne et al. 2020, *Phil. Trans. B*, [10.1098/rstb.2019.0517](https://doi.org/10.1098/rstb.2019.0517).
-- Shuttleworth et al. 2019, *J. Hydrol. X*, [10.1016/j.hydroa.2018.100006](https://doi.org/10.1016/j.hydroa.2018.100006).
-- Pilkington et al. 2021, *Ecol. Solut. Evid.*, [10.1002/2688-8319.12113](https://doi.org/10.1002/2688-8319.12113).
-- Rydgren et al. 2025, *Ecol. Appl.*, [10.1002/eap.70138](https://doi.org/10.1002/eap.70138).
-- Eppinga et al. 2009, *Plant Ecol.*, [10.1007/s11258-007-9309-6](https://doi.org/10.1007/s11258-007-9309-6).
-- Labenski et al. 2024, [10.1016/j.indic.2024.100492](https://doi.org/10.1016/j.indic.2024.100492).
-- Little et al. 2024, *Fire Ecology*, [10.1186/s42408-024-00248-0](https://doi.org/10.1186/s42408-024-00248-0).
-- Huang & Rein 2015, *Int. J. Wildland Fire*, [10.1071/WF14178](https://doi.org/10.1071/WF14178).
-- Wilson et al. 2014, *J. Appl. Ecol.*, [10.1111/1365-2664.12173](https://doi.org/10.1111/1365-2664.12173).
-- Allen & Smith 1996, *J. Climate*, [10.1175/1520-0442(1996)009<3373:MCSDIO>2.0.CO;2](https://doi.org/10.1175/1520-0442%281996%29009%3C3373:MCSDIO%3E2.0.CO;2).
 
 *Downloaded, waiting in `Literature/Unsorted/` to be filed with `/litsort`* (recommended by the readers of library papers, 15 December 2026)
 
-- Ritchie et al. 2021, *Nature*, [10.1038/s41586-021-03263-2](https://doi.org/10.1038/s41586-021-03263-2) (NORA postprint): overshooting tipping thresholds.
-- Sowter et al. 2013, *Remote Sens. Lett.*, [10.1080/2150704X.2013.823673](https://doi.org/10.1080/2150704X.2013.823673) (NORA manuscript): the original ISBAS method.
-- Thompson & Sieber 2011, *IMA J. Appl. Math.*, [10.1093/imamat/hxq060](https://doi.org/10.1093/imamat/hxq060) (arXiv): window and bandwidth choice for tipping prediction.
-- Boettiger & Hastings 2012, *J. R. Soc. Interface*, [10.1098/rsif.2012.0125](https://doi.org/10.1098/rsif.2012.0125) (arXiv): limits to detecting early warnings.
-- Boettiger & Hastings 2012, *Proc. R. Soc. B*, [10.1098/rspb.2012.2085](https://doi.org/10.1098/rspb.2012.2085) (arXiv): early warnings and the prosecutor's fallacy.
-- van der Bolt et al. 2021, *J. R. Soc. Interface*, [10.1098/rsif.2020.0935](https://doi.org/10.1098/rsif.2020.0935): no warning for slow transitions.
-- Peng et al. 1994, *Phys. Rev. E*, [10.1103/PhysRevE.49.1685](https://doi.org/10.1103/PhysRevE.49.1685): the original DFA.
-- De Zan et al. 2014, *IEEE TGRS*, [10.1109/TGRS.2013.2241069](https://doi.org/10.1109/TGRS.2013.2241069) (DLR copy): InSAR soil-moisture model (phase bias).
-- Burthe et al., *J. Appl. Ecol.* 53:666–676, [10.1111/1365-2664.12519](https://doi.org/10.1111/1365-2664.12519) (NORA postprint): do indicators predict change in long-term data?
-- Evans et al. 2021, *Front. Environ. Sci.*, [10.3389/fenvs.2021.630752](https://doi.org/10.3389/fenvs.2021.630752): peat cameras for subsidence and water table.
-- Bechtold et al. 2018, *Remote Sens.*, [10.3390/rs10040536](https://doi.org/10.3390/rs10040536): water-table depth from ENVISAT C-band backscatter.
-- Fibbi et al. 2026, *ESPL*, [10.1002/esp.70339](https://doi.org/10.1002/esp.70339) (added by the user).
 
 *Not attempted*
 
+- Alibakhshi et al. 2017, *Remote Sens.*, [10.3390/rs9040352](https://doi.org/10.3390/rs9040352) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Buxton et al. 2021, *Glob. Change Biol.*, [10.1111/gcb.15939](https://doi.org/10.1111/gcb.15939) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Benscoter et al. 2011, *Int. J. Wildland Fire*, [10.1071/WF08183](https://doi.org/10.1071/WF08183) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Lukenbach et al. 2015, *Hydrol. Process.*, [10.1002/hyp.10440](https://doi.org/10.1002/hyp.10440) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Davies et al. 2013, *For. Ecol. Manage.*, [10.1016/j.foreco.2013.07.051](https://doi.org/10.1016/j.foreco.2013.07.051) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Rein & Huang 2021, *Curr. Opin. Environ. Sci. Health*, [10.1016/j.coesh.2021.100296](https://doi.org/10.1016/j.coesh.2021.100296) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Millin-Chalabi 2016, PhD thesis, University of Manchester (no DOI) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Evans et al. 1999, *J. Hydrol.*, [10.1016/s0022-1694(99)00085-2](https://doi.org/10.1016/s0022-1694(99)00085-2) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Wilson et al. 2010, *J. Hydrol.*, [10.1016/j.jhydrol.2010.07.042](https://doi.org/10.1016/j.jhydrol.2010.07.042) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Peichl et al. 2014, *Environ. Res. Lett.*, [10.1088/1748-9326/9/5/055006](https://doi.org/10.1088/1748-9326/9/5/055006) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Sloan et al. 2018, *Mires and Peat*, [10.19189/map.2018.omb.348](https://doi.org/10.19189/map.2018.omb.348) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Chambers et al. 1999, *J. Appl. Ecol.*, [10.1046/j.1365-2664.1999.00435.x](https://doi.org/10.1046/j.1365-2664.1999.00435.x) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Rietkerk et al. 2004, *Am. Nat.*, [10.1086/383065](https://doi.org/10.1086/383065) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Rietkerk et al. 2004, *Science*, [10.1126/science.1101867](https://doi.org/10.1126/science.1101867) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Christie et al. 2019, *J. Appl. Ecol.*, [10.1111/1365-2664.13499](https://doi.org/10.1111/1365-2664.13499) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Lopez Bernal et al. 2018, *Int. J. Epidemiol.*, [10.1093/ije/dyy135](https://doi.org/10.1093/ije/dyy135) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Génin et al. 2018, *Ecol. Indic.*, [10.1016/j.ecolind.2017.10.071](https://doi.org/10.1016/j.ecolind.2017.10.071) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Allen & Robertson 1996, *Clim. Dyn.*, [10.1007/s003820050142](https://doi.org/10.1007/s003820050142) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Luke & Cox 2011, *Eur. J. Soil Sci.*, [10.1111/j.1365-2389.2010.01312.x](https://doi.org/10.1111/j.1365-2389.2010.01312.x) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Schmidt et al. 2018, *Remote Sens. Ecol. Conserv.*, [10.1002/rse2.68](https://doi.org/10.1002/rse2.68) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Shotbolt et al. 1998, *Forestry*, [10.1093/forestry/71.4.311](https://doi.org/10.1093/forestry/71.4.311) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Khvorostyanov et al. 2008, *Tellus B*, [10.1111/j.1600-0889.2007.00333.x](https://doi.org/10.1111/j.1600-0889.2007.00333.x) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Stewart-Oaten et al. 1986, *Ecology*, [10.2307/1939815](https://doi.org/10.2307/1939815) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Génin et al. 2018, *Methods Ecol. Evol.*, [10.1111/2041-210x.13058](https://doi.org/10.1111/2041-210x.13058) (from the reference lists of papers filed on 17 December 2026; see the priority lists for why).
+- Wilson 2025, *JGR Biogeosci.*, [10.1029/2024JG008670](https://doi.org/10.1029/2024JG008670) (EGMS surface motion for peat condition; found in `fibbi2026espl`'s references, 17 December 2026).
 - Smith & Boers 2023 author correction, [10.1038/s41559-024-02410-y](https://doi.org/10.1038/s41559-024-02410-y) (check whether it changes anything cited from `smith2023natecolevol`).
 - Priority 3 below: the classics are listed without DOIs, and the software (`ewstools` [10.21105/joss.05038](https://doi.org/10.21105/joss.05038), `kramersmoyal` [10.21105/joss.01693](https://doi.org/10.21105/joss.01693), `Langevin` [10.32614/CRAN.package.Langevin](https://doi.org/10.32614/CRAN.package.Langevin)) and the Dryad dataset ([10.5061/dryad.qjq2bvqt2](https://doi.org/10.5061/dryad.qjq2bvqt2); ask Andersen) are not papers.
 - *Ask the collaborators* below: not public.
@@ -125,12 +120,14 @@ Back to the [hub](README.md).
 | Bathiany et al. 2024, *Surv. Geophys.* | [10.1007/s10712-024-09833-z](https://doi.org/10.1007/s10712-024-09833-z) (filed: `bathiany2025survgeophys`) | Review of EO resilience monitoring (no peat: a gap) |
 | Clarke et al. 2026, *J. Phys. Complexity* | [10.1088/2632-072X/ae6217](https://doi.org/10.1088/2632-072X/ae6217) (filed: `clarke2026jpcomplex`) | When spatial EWS beat temporal ones |
 | Dakos et al. 2024, *Earth Syst. Dynam.* | [10.5194/esd-15-1117-2024](https://doi.org/10.5194/esd-15-1117-2024) (filed: `dakos2024esd`) | Review of tipping detection; hindsight bias |
+| Alibakhshi, Groen, Rautiainen & Naimi 2017, *Remote Sens.* 9:352 | [10.3390/rs9040352](https://doi.org/10.3390/rs9040352) | Early warning signals from remote sensing in a wetland, with an ARMA null model: a closer analogue than `foti2013pnas` (from `lenton2022ptrsb`; DOI checked against Crossref on 17 December 2026) |
+| Buxton, Abrams, Boulton, Barlow, Rangel Smith, Van Stroud, Lees & Lenton 2021, *Glob. Change Biol.* 28:571 | [10.1111/gcb.15939](https://doi.org/10.1111/gcb.15939) | Exeter group compare directly measured recovery rate with AR(1) from Sentinel-2: a method template for gap 3 (from `lenton2022ptrsb`; DOI checked against Crossref on 17 December 2026) |
 
 ### Peat dynamics and bistability
 
 | Paper | DOI | Why |
 | --- | --- | --- |
-| Hilbert, Roulet & Moore 2000, *J. Ecol.* | [10.1046/j.1365-2745.2000.00438.x](https://doi.org/10.1046/j.1365-2745.2000.00438.x) | Peatlands as dynamical systems: the classic bistability model |
+| Hilbert, Roulet & Moore 2000, *J. Ecol.* | [10.1046/j.1365-2745.2000.00438.x](https://doi.org/10.1046/j.1365-2745.2000.00438.x) (filed: `hilbert2000jecol`) | Peatlands as dynamical systems: the classic bistability model |
 | Waddington et al. 2015, *Ecohydrology* | [10.1002/eco.1493](https://doi.org/10.1002/eco.1493) (filed: `waddington2015ecohydrol`) | Hydrological feedbacks in northern peatlands |
 | Mahdiyasa et al. 2022, *Ecohydrology* (MPeat) | [10.1002/eco.2361](https://doi.org/10.1002/eco.2361) | Nottingham's coupled mechanical–ecohydrological peat model |
 | Mahdiyasa et al. 2023, *Ecol. Model.* | [10.1016/j.ecolmodel.2023.110299](https://doi.org/10.1016/j.ecolmodel.2023.110299) (filed: `mahdiyasa2023ecolmodel`) | Mechanical feedbacks and peat response to disturbance (including fire) |
@@ -167,13 +164,18 @@ Back to the [hub](README.md).
 - Wilkinson et al. 2023, *Nat. Clim. Change*, [10.1038/s41558-023-01657-w](https://doi.org/10.1038/s41558-023-01657-w) (filed: `wilkinson2023natclim`).
 - Wilkinson et al. 2020, *ERL*, [10.1088/1748-9326/aba7e8](https://doi.org/10.1088/1748-9326/aba7e8) (filed: `wilkinson2020erl`).
 - Davies et al. 2016, *Phil. Trans. B*, [10.1098/rstb.2015.0342](https://doi.org/10.1098/rstb.2015.0342) (filed: `davies2016ptrsb`): the muirburn evidence debate.
-- Labenski et al. 2024, *Ecol. Indic.*, [10.1016/j.indic.2024.100492](https://doi.org/10.1016/j.indic.2024.100492).
-- Little et al. 2024, *Fire Ecology*, [10.1186/s42408-024-00248-0](https://doi.org/10.1186/s42408-024-00248-0).
-- Huang & Rein 2015, *Int. J. Wildland Fire*, [10.1071/WF14178](https://doi.org/10.1071/WF14178): critical moisture for peat smouldering.
+- Labenski et al. 2024, *Environ. Sustain. Indic.*, [10.1016/j.indic.2024.100492](https://doi.org/10.1016/j.indic.2024.100492) (filed: `labenski2024esi`).
+- Little et al. 2024, *Fire Ecology*, [10.1186/s42408-024-00248-0](https://doi.org/10.1186/s42408-024-00248-0) (filed: `little2024fireecol`).
+- Huang & Rein 2015, *Int. J. Wildland Fire*, [10.1071/WF14178](https://doi.org/10.1071/WF14178) (filed: `huang2015ijwf`): critical moisture for peat smouldering.
 - Millin-Chalabi et al. 2013, *IJRS*, [10.1080/01431161.2013.860658](https://doi.org/10.1080/01431161.2013.860658).
+- Benscoter et al. 2011, *Int. J. Wildland Fire* 20:418, [10.1071/WF08183](https://doi.org/10.1071/WF08183): depth-of-burn experiments in peat columns that `huang2015ijwf` is validated against (DOI checked against Crossref on 17 December 2026).
+- Lukenbach et al. 2015, *Hydrol. Process.* 29:4114, [10.1002/hyp.10440](https://doi.org/10.1002/hyp.10440): hydrological controls on deep burning; source of the 250% smouldering threshold used in `little2024fireecol` (the paper prints no DOI: Crossref match, check before citing).
+- Davies et al. 2013, *For. Ecol. Manage.* 308:169, [10.1016/j.foreco.2013.07.051](https://doi.org/10.1016/j.foreco.2013.07.051): peat consumption and carbon loss in a temperate smouldering fire (from `huang2015ijwf`; DOI checked against Crossref on 17 December 2026).
+- Rein & Huang 2021, *Curr. Opin. Environ. Sci. Health* 24:100296, [10.1016/j.coesh.2021.100296](https://doi.org/10.1016/j.coesh.2021.100296): review of smouldering wildfires (from `labenski2024esi`; DOI checked against Crossref on 17 December 2026).
+- Millin-Chalabi 2016, PhD thesis, University of Manchester *(thesis)*: how long SAR burn scars persist over moorland (suggested by the reviewer of `labenski2024esi`; title and link not yet found: check before citing).
 
 **Hydrology, drought, carbon**
-- Rinne et al. 2020, *Phil. Trans. B*, [10.1098/rstb.2019.0517](https://doi.org/10.1098/rstb.2019.0517).
+- Rinne et al. 2020, *Phil. Trans. B*, [10.1098/rstb.2019.0517](https://doi.org/10.1098/rstb.2019.0517) (filed: `rinne2020ptrsb`).
 - Furukawa et al. 2025, *Ecohydrology*, [10.1002/eco.70158](https://doi.org/10.1002/eco.70158) (filed: `furukawa2025ecohydrol`).
 - Swindles et al. 2019, *Nat. Geosci.*, [10.1038/s41561-019-0462-z](https://doi.org/10.1038/s41561-019-0462-z) (filed: `swindles2019natgeo`).
 - Loisel et al. 2021, *Nat. Clim. Change*, [10.1038/s41558-020-00944-0](https://doi.org/10.1038/s41558-020-00944-0) (filed: `loisel2021natclim`).
@@ -184,41 +186,53 @@ Back to the [hub](README.md).
 - Morris et al. 2015, *GRL*, [10.1002/2015GL066824](https://doi.org/10.1002/2015GL066824) (filed: `morris2015grl`).
 - Howie & Hebda 2018, *Hydrol. Process.*, [10.1002/hyp.11622](https://doi.org/10.1002/hyp.11622): bog breathing as a measure.
 - Morton & Heinemeyer 2019, *Wetl. Ecol. Manag.*, [10.1007/s11273-019-09672-5](https://doi.org/10.1007/s11273-019-09672-5) (filed: `morton2019wem`).
+- Evans, Burt, Holden & Adamson 1999, *J. Hydrol.* 221:141, [10.1016/s0022-1694(99)00085-2](https://doi.org/10.1016/s0022-1694(99)00085-2): runoff and water-table response in blanket peat through the 1995 dry summer; cited by four library papers (gaps 2 and 3; DOI checked against Crossref on 17 December 2026).
+- Wilson et al. 2010, *J. Hydrol.* 391:377, [10.1016/j.jhydrol.2010.07.042](https://doi.org/10.1016/j.jhydrol.2010.07.042): water-table recovery timescales after drain blocking in Welsh blanket bog; cited by three library papers (gap 3; DOI checked against Crossref on 17 December 2026).
+- Peichl et al. 2014, *Environ. Res. Lett.* 9:055006, [10.1088/1748-9326/9/5/055006](https://doi.org/10.1088/1748-9326/9/5/055006): water-table threshold effects on CO2 exchange over 12 years at Degerö (from `rinne2020ptrsb`; DOI checked against Crossref on 17 December 2026).
 
 **Vegetation, erosion, restoration**
 - Andersen et al. 2017, *Restor. Ecol.*, [10.1111/rec.12415](https://doi.org/10.1111/rec.12415): progress and challenges of peatland restoration in Western Europe.
-- Shuttleworth et al. 2019, *J. Hydrol. X*, [10.1016/j.hydroa.2018.100006](https://doi.org/10.1016/j.hydroa.2018.100006).
+- Shuttleworth et al. 2019, *J. Hydrol. X*, [10.1016/j.hydroa.2018.100006](https://doi.org/10.1016/j.hydroa.2018.100006) (filed: `shuttleworth2019jhydrolx`).
 - Menberu et al. 2016, *WRR*, [10.1002/2015WR018578](https://doi.org/10.1002/2015WR018578): water-table changes after restoration (Finland, BACI).
-- Wauchope et al. 2021, *TREE*, [10.1016/j.tree.2020.11.001](https://doi.org/10.1016/j.tree.2020.11.001): evaluating impact with time-series data (BACI, synthetic control).
+- Wauchope et al. 2021, *TREE*, [10.1016/j.tree.2020.11.001](https://doi.org/10.1016/j.tree.2020.11.001) (filed: `wauchope2021tree`): evaluating impact with time-series data (BACI, synthetic control).
 - Gatis et al. 2023, *Sci. Rep.*, [10.1038/s41598-023-40285-4](https://doi.org/10.1038/s41598-023-40285-4) (filed: `gatis2023scirep`): Exmoor restoration and water storage.
-- Eppinga et al. 2009, *Plant Ecol.*, [10.1007/s11258-007-9309-6](https://doi.org/10.1007/s11258-007-9309-6).
+- Eppinga et al. 2009, *Plant Ecol.*, [10.1007/s11258-007-9309-6](https://doi.org/10.1007/s11258-007-9309-6) (filed: `eppinga2009plantecol`).
 - Dieleman et al. 2015, *GCB*, [10.1111/gcb.12643](https://doi.org/10.1111/gcb.12643): *Sphagnum*-to-graminoid shift.
-- Pilkington et al. 2021, *Ecol. Solut. Evid.*, [10.1002/2688-8319.12113](https://doi.org/10.1002/2688-8319.12113) (*Molinia*).
+- Pilkington et al. 2021, *Ecol. Solut. Evid.*, [10.1002/2688-8319.12113](https://doi.org/10.1002/2688-8319.12113) (filed: `pilkington2021ese`) (*Molinia*).
 - Evans & Lindsay 2010, *Clim. Res.*, [10.3354/cr00887](https://doi.org/10.3354/cr00887) (filed: `evans2010climres`): gullying turns sink into source.
 - Trippier et al. 2021, JNCC Report 674 *(report)*, https://hub.jncc.gov.uk/assets/66e8cb57-0113-4eea-82d0-1c26b20513eb: Sentinel-2 bare-peat change.
 - Artz et al. 2019, *STOTEN*, [10.1016/j.scitotenv.2018.12.327](https://doi.org/10.1016/j.scitotenv.2018.12.327): Scottish peat condition from EO.
 - Rietkerk et al. 2021, *Science*, [10.1126/science.abj0359](https://doi.org/10.1126/science.abj0359) (filed: `rietkerk2021science`): patterns can let systems evade tipping.
 - Hancock et al. 2018, *Appl. Veg. Sci.*, [10.1111/avsc.12367](https://doi.org/10.1111/avsc.12367): Flow Country restoration vegetation.
-- Rydgren et al. 2025, *Ecol. Appl.*, [10.1002/eap.70138](https://doi.org/10.1002/eap.70138): recovery time of formerly afforested bog.
+- Rydgren et al. 2025, *Ecol. Appl.*, [10.1002/eap.70138](https://doi.org/10.1002/eap.70138) (filed: `rydgren2025ecolappl`): recovery time of formerly afforested bog.
 - Hughes et al. 2025, *J. Appl. Ecol.* 62:2357 (forest-to-bog BACI; DOI not found), https://pure.uhi.ac.uk/en/publications/hydrological-and-vegetation-change-during-peatland-restoration-at/. Data: Dryad [10.5061/dryad.qjq2bvqt2](https://doi.org/10.5061/dryad.qjq2bvqt2). Ask Andersen.
+- Sloan, Payne, Anderson, Gilbert, Mauquoy, Newton & Andersen 2018, *Mires and Peat* 23:06, [10.19189/map.2018.omb.348](https://doi.org/10.19189/map.2018.omb.348): surface subsidence in an afforested Flow Country peatland 50 years after planting; ground data for checking InSAR (Andersen is a co-author; `rydgren2025ecolappl` cites it as 2019; DOI checked against Crossref on 17 December 2026).
+- Chambers, Mauquoy & Todd 1999, *J. Appl. Ecol.* 36:719, [10.1046/j.1365-2664.1999.00435.x](https://doi.org/10.1046/j.1365-2664.1999.00435.x): recent rise of *Molinia* on Exmoor and elsewhere (palaeo baseline for south-west England; `pilkington2021ese` misprints the volume as 26; DOI checked against Crossref on 17 December 2026).
+- Rietkerk et al. 2004, *Am. Nat.* 163:699, [10.1086/383065](https://doi.org/10.1086/383065): the bog-patterning model that `eppinga2009plantecol` extends (the paper prints no DOI: Crossref match, DOI checked against Crossref on 17 December 2026).
+- Christie et al. 2019, *J. Appl. Ecol.* 56:2742, [10.1111/1365-2664.13499](https://doi.org/10.1111/1365-2664.13499): simple study designs give inaccurate impact estimates; BACI (from `wauchope2021tree`; DOI checked against Crossref on 17 December 2026).
+- Lopez Bernal et al. 2018, *Int. J. Epidemiol.* 47:2082, [10.1093/ije/dyy135](https://doi.org/10.1093/ije/dyy135): controls in interrupted time series (from `wauchope2021tree`; DOI checked against Crossref on 17 December 2026).
 
 **Wildlife (motivation)**
 - Carroll et al. 2015, *Nat. Commun.*, [10.1038/ncomms8851](https://doi.org/10.1038/ncomms8851) (filed: `carroll2015natcomms`): water table → craneflies → birds.
-- Wilson et al. 2014, *J. Appl. Ecol.*, [10.1111/1365-2664.12173](https://doi.org/10.1111/1365-2664.12173): forest-edge effects on waders.
+- Wilson et al. 2014, *J. Appl. Ecol.*, [10.1111/1365-2664.12173](https://doi.org/10.1111/1365-2664.12173) (filed: `wilson2014jappecol`): forest-edge effects on waders.
 
 **EWS methods**
 - Boers 2021, *Nat. Clim. Change*, [10.1038/s41558-021-01097-4](https://doi.org/10.1038/s41558-021-01097-4) (filed: `boers2021natclim`): restoring-rate estimation.
-- Nijp et al. 2019, *GCB*, [10.1111/gcb.14591](https://doi.org/10.1111/gcb.14591): spatial EWS in real landscapes.
+- Nijp et al. 2019, *GCB*, [10.1111/gcb.14591](https://doi.org/10.1111/gcb.14591) (filed: `nijp2019gcb`): spatial EWS in real landscapes.
 - Majumder et al. 2019, *Ecology*, [10.1002/ecy.2722](https://doi.org/10.1002/ecy.2722) (filed: `majumder2019ecology`): thresholds from spatial data.
-- Lenton et al. 2022, *Phil. Trans. B*, [10.1098/rstb.2021.0383](https://doi.org/10.1098/rstb.2021.0383): a resilience-sensing system.
+- Lenton et al. 2022, *Phil. Trans. B*, [10.1098/rstb.2021.0383](https://doi.org/10.1098/rstb.2021.0383) (filed: `lenton2022ptrsb`): a resilience-sensing system.
 - Huntingford et al. 2026, EGUsphere, [10.5194/egusphere-2026-5606](https://doi.org/10.5194/egusphere-2026-5606) (filed: `huntingford2026egusphere`): process-informed EWS (open for comment until 19 January 2027).
 - Du Plessis et al. 2026, arXiv:2610.01677: forecast skill of EWS.
 - Dini et al. 2026, *NHESS*, [10.5194/nhess-26-863-2026](https://doi.org/10.5194/nhess-26-863-2026) (filed: `dini2026nhess`): InSAR coherence precursors to slope failure.
 - Das, Priyadarshana & Grebby 2023, arXiv:2302.00781: InSAR precursors of a tailings-dam failure.
+- Génin et al. 2018, *Ecol. Indic.* 94:520, [10.1016/j.ecolind.2017.10.071](https://doi.org/10.1016/j.ecolind.2017.10.071): spatially heterogeneous stressors alter spatial indicators (gap 5; from `nijp2019gcb`; DOI checked against Crossref on 17 December 2026).
+- Rietkerk et al. 2004, *Science* 305:1926, [10.1126/science.1101867](https://doi.org/10.1126/science.1101867): self-organised patchiness and catastrophic shifts; cited by 12 library papers (the paper prints no DOI: Crossref match, DOI checked against Crossref on 17 December 2026).
+- Allen & Robertson 1996, *Clim. Dyn.* 12:775, [10.1007/s003820050142](https://doi.org/10.1007/s003820050142): multichannel Monte Carlo SSA against coloured noise; significance across many InSAR pixels (from `allen1996jclim`, cited there as in press; Crossref match, DOI checked against Crossref on 17 December 2026).
+- Luke & Cox 2011, *Eur. J. Soil Sci.* 62:5, [10.1111/j.1365-2389.2010.01312.x](https://doi.org/10.1111/j.1365-2389.2010.01312.x): the original compost-bomb model (rate-tipping of soil carbon; from `wieczorek2011prsa`; DOI checked against Crossref on 17 December 2026).
 
 **Satellite data**
 - Alshammari et al. 2018, *Remote Sensing*, [10.3390/rs10071103](https://doi.org/10.3390/rs10071103) (filed: `alshammari2018rs`).
-- Alshammari et al. 2020, *JGR Biogeosci.*, [10.1029/2018JG004953](https://doi.org/10.1029/2018JG004953).
+- Alshammari et al. 2020, *JGR Biogeosci.*, [10.1029/2018JG004953](https://doi.org/10.1029/2018JG004953) (filed: `alshammari2020jgrb`).
 - Tampuu et al. 2020, *Remote Sensing*, [10.3390/rs12101566](https://doi.org/10.3390/rs12101566) (filed: `tampuu2020rs`).
 - Cigna & Sowter 2017, *RSE*, [10.1016/j.rse.2017.05.016](https://doi.org/10.1016/j.rse.2017.05.016).
 - Ansari, De Zan & Parizzi 2021, *IEEE TGRS*, [10.1109/TGRS.2020.3003421](https://doi.org/10.1109/TGRS.2020.3003421) (filed: `ansari2021tgrs`).
@@ -226,11 +240,22 @@ Back to the [hub](README.md).
 - Mleczko et al. 2025, *RSE*, [10.1016/j.rse.2025.115009](https://doi.org/10.1016/j.rse.2025.115009) (filed: `mleczko2025rse`): tropical peat hydrology and C-band SBAS.
 - Hoyt et al. 2020, *Nat. Geosci.*, [10.1038/s41561-020-0575-4](https://doi.org/10.1038/s41561-020-0575-4).
 - Williamson et al. 2026, *Sustain. Environ.*, [10.1080/27658511.2026.2735759](https://doi.org/10.1080/27658511.2026.2735759) (filed: `williamson2026sustenv`): MRV of peat water table.
-- Fibbi et al. 2026, *ESPL*, [10.1002/esp.70339](https://doi.org/10.1002/esp.70339): "Detecting peat-like behaviour areas using European Ground Motion Service data".
+- Fibbi et al. 2026, *ESPL*, [10.1002/esp.70339](https://doi.org/10.1002/esp.70339) (filed: `fibbi2026espl`): "Detecting peat-like behaviour areas using European Ground Motion Service data".
+- Wilson 2025, *JGR Biogeosci.* 130:e2024JG008670, [10.1029/2024JG008670](https://doi.org/10.1029/2024JG008670): "Monitoring Peatland Condition and Restoration Sites Using Vertical Surface Motion Data From the European Ground Motion Service". A direct test of EGMS for peat condition and restoration; cited by `fibbi2026espl` (DOI checked against Crossref on 17 December 2026; not yet read).
+- Schmidt et al. 2018, *Remote Sens. Ecol. Conserv.* 4:225, [10.1002/rse2.68](https://doi.org/10.1002/rse2.68): Sentinel-1 and Sentinel-2 for heathland condition, including *Calluna* height (from `labenski2024esi`; DOI checked against Crossref on 17 December 2026).
 
 ## Priority 3: background and classics
 
 See section 8 of each theme note. These include:
+
+*Added 17 December 2026 from the reference lists of filed papers (DOI checked against Crossref on 17 December 2026):*
+
+- Shotbolt, Anderson & Townend 1998, *Forestry* 71:311, [10.1093/forestry/71.4.311](https://doi.org/10.1093/forestry/71.4.311): source of the "up to 40 m" forest edge effect on bog hydrology (from `wilson2014jappecol`).
+- Khvorostyanov et al. 2008, *Tellus B* 60:250, [10.1111/j.1600-0889.2007.00333.x](https://doi.org/10.1111/j.1600-0889.2007.00333.x): permafrost carbon and heat from decomposition (from `wieczorek2011prsa`; fits Sudakow's permafrost work).
+- Stewart-Oaten, Murdoch & Parker 1986, *Ecology* 67:929, [10.2307/1939815](https://doi.org/10.2307/1939815): the classic BACI paper (from `wauchope2021tree`).
+- Génin et al. 2018, *Methods Ecol. Evol.* 9:2067, [10.1111/2041-210x.13058](https://doi.org/10.1111/2041-210x.13058): the R package spatialwarnings (from `nijp2019gcb`, which prints no DOI: Crossref match).
+
+Also these:
 
 - the muirburn debate (Brown & Holden 2020; Ashby & Heinemeyer 2021);
 - the savanna–forest bistability analogues (Staver et al. 2011; Hirota et al. 2011);
@@ -247,6 +272,10 @@ See section 8 of each theme note. These include:
 
 ## Ask the collaborators rather than download
 
+- Labenski et al.'s fire polygons and recovery times for 38 South Pennine fires, 2018–2022 (data "available on request"; perhaps through Andersen and the NERC Highlight grant NE/T003553/1 shared with `ivison2025cee`). Added 17 December 2026.
+- Talaheel (Forsinard Flows) plot coordinates and treatment boundaries, Standard vs Enhanced restoration, winter 2015/16, from `rydgren2025ecolappl` (Andersen). Added 17 December 2026.
+- Dated forest felling at Flow Country forest-to-bog sites, to measure recovery after felling (Andersen). Added 17 December 2026.
+- Environmental layers at ISBAS-pixel scale for the ~400 km² EGU area (peat depth, DTM or wetness index, drains, forestry, restoration history), for a null model for spatial indicators (`nijp2019gcb`; Bradley, Large, Andersen). Added 17 December 2026.
 - FIRE BLANKET outputs and any unpublished InSAR-fire analysis (Andersen, Large, Marshall).
 - Leverhulme Research Leadership Award outputs on blanket bog resilience and the 2018 drought (PI Andersen; Nottingham a partner).
 - The follow-up paper to EGU2019-4246 (Marshall, Bradley).
